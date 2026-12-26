@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8e7c9">
+  <meta name="description" content="Responda a 15 perguntas de História do Brasil e do mundo. Do nível fácil ao difícil, você tem três ajudas para usar.">
+  <title>Quiz de História</title>
+  <link rel="icon" href="assets/icone.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/panorama.webp" as="image">
+  <link rel="stylesheet" href="estilo.css">
+  <script src="quiz.js" defer></script>
+</head>
+<body>
+  <svg class="simbolos" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="ramo" viewBox="0 0 56 66">
+      <path d="M51 62Q6 48 12 6" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 17Q6 7 17 0Q19 9 12 17M13 27Q1 24 1 10Q12 16 13 27M13 26Q12 14 26 10Q24 22 13 26M18 38Q5 37 1 24Q12 26 18 38M17 36Q14 24 28 19Q27 30 17 36M25 47Q12 50 5 38Q17 38 25 47M24 46Q18 36 31 27Q32 39 24 46M37 56Q24 62 14 51Q25 48 37 56M35 55Q25 46 37 37Q40 47 35 55M50 61Q42 70 28 62Q39 55 50 61M48 60Q36 56 44 44Q51 51 48 60"/>
+    </symbol>
+    <symbol id="trofeu" viewBox="0 0 24 24">
+      <path d="M7 4H3v2a5 5 0 0 0 5 5m9-7h4v2a5 5 0 0 1-5 5M12 15v4m-4 2h8m-6-2h4"/>
+      <path fill="#f6d584" d="M7 2.5h10V8c0 4-2.4 7-5 7s-5-3-5-7Z"/>
+    </symbol>
+    <symbol id="lampada" viewBox="0 0 24 24">
+      <path d="M9 16c0-2.5-3-3.5-3-7a6 6 0 0 1 12 0c0 3.5-3 4.5-3 7ZM9.5 19h5m-4 2.5h3M10 9l2 2 2-2m-2 2v5M2 9h1m18 0h1M3.5 3l1 1m15 0 1-1"/>
+    </symbol>
+    <symbol id="seta" viewBox="0 0 24 24">
+      <path d="M3.5 12h17m-7-7 7 7-7 7"/>
+    </symbol>
+    <symbol id="reinicio" viewBox="0 0 24 24">
+      <path d="M3 10a9 9 0 1 1 2 8M3 4v6h6"/>
+    </symbol>
+    <symbol id="info" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.25"/><path d="M12 16.2v-5M12 7.5v.2" stroke-width="2.4"/>
+    </symbol>
+  </svg>
+
+  <main>
+    <h1>
+      <svg aria-hidden="true"><use href="#ramo"/></svg>
+      Quiz de História
+      <svg aria-hidden="true"><use href="#ramo"/></svg>
+    </h1>
+    <section class="cartao" aria-label="Quiz de História">
+      <div id="carregando" role="status">Carregando perguntas…</div>
+      <noscript>Ative o JavaScript para jogar.</noscript>
+      <div id="jogo" hidden>
+        <header>
+          <div class="posicao">
+            <span id="contador"></span>
+            <span id="nivel"></span>
+          </div>
+          <div class="placar">
+            <svg class="icone" aria-hidden="true"><use href="#trofeu"/></svg>
+            <span id="acertos"></span>
+          </div>
+        </header>
+        <div id="progresso" aria-hidden="true"></div>
+        <h2 id="pergunta" tabindex="-1"></h2>
+        <div id="opcoes" role="group" aria-labelledby="pergunta"></div>
+        <div class="divisor" aria-hidden="true"><span></span></div>
+        <footer id="controles">
+          <button id="regras" class="secundario" aria-label="Como jogar" title="Como jogar">
+            <svg class="icone" aria-hidden="true"><use href="#info"/></svg>
+          </button>
+          <button id="ajuda" class="principal" title="Eliminar duas alternativas erradas">
+            <svg class="icone" aria-hidden="true"><use href="#lampada"/></svg>
+            <span id="rotulo-ajuda">Ajuda 50/50</span>
+            <span id="saldo"></span>
+          </button>
+          <button id="reiniciar" class="secundario" aria-label="Reiniciar partida" title="Reiniciar partida">
+            <svg class="icone" aria-hidden="true"><use href="#reinicio"/></svg>
+          </button>
+        </footer>
+        <div id="retorno" hidden>
+          <div id="explicacao"></div>
+          <button id="avancar" class="principal">
+            <span id="rotulo-avancar">Próxima</span>
+            <svg class="icone" aria-hidden="true"><use href="#seta"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="resultado" hidden>
+        <svg class="icone" aria-hidden="true"><use href="#trofeu"/></svg>
+        <h2 id="titulo-final" tabindex="-1"></h2>
+        <p id="total"></p>
+        <ul id="desempenho"></ul>
+        <button id="repetir" class="principal">
+          <svg class="icone" aria-hidden="true"><use href="#reinicio"/></svg>Jogar novamente
+        </button>
+      </div>
+    </section>
+    <div id="anuncio" class="leitor" role="status" aria-atomic="true"></div>
+  </main>
+
+  <dialog id="instrucoes" aria-labelledby="sobre">
+    <h2 id="sobre">Como jogar</h2>
+    <p>São 15 perguntas sorteadas. Primeiro vêm 5 fáceis, depois 5 médias e, por último, 5 difíceis.</p>
+    <p>Toque em uma opção para responder. Cada acerto vale um ponto. Mesmo se errar, você continua na partida.</p>
+    <p>A <strong>ajuda 50/50</strong> retira duas opções erradas ao acaso. Você pode usá-la três vezes na partida, uma por pergunta.</p>
+    <form method="dialog"><button class="principal">Entendi</button></form>
+  </dialog>
+  <dialog id="confirmacao" aria-labelledby="msg-reiniciar">
+    <h2 id="msg-reiniciar">Reiniciar partida?</h2>
+    <p>A pontuação será zerada. Você receberá três ajudas e um novo sorteio de perguntas.</p>
+    <form method="dialog">
+      <button class="cancelar" value="cancelar" autofocus>Cancelar</button>
+      <button class="principal" value="reiniciar">Reiniciar</button>
+    </form>
+  </dialog>
+</body>
+</html>
