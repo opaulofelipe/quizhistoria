@@ -1,6 +1,13 @@
 'use strict';
 
 const niveis = { facil: 'Fácil', medio: 'Médio', dificil: 'Difícil' };
+const temas = {
+  antiguidade: { nome: 'Antiguidade', datas: 'Da Pré-História a 476' },
+  medieval: { nome: 'Medieval', datas: 'De 476 a 1453' },
+  modernidade: { nome: 'Modernidade', datas: 'De 1453 a 1789' },
+  contemporaneidade: { nome: 'Contemporaneidade', datas: 'De 1789 aos dias atuais' }
+};
+const todos = 'todos';
 const porNivel = 5;
 const limiteAjudas = 3;
 const id = nome => document.getElementById(nome);
@@ -9,6 +16,7 @@ const ajuda = id('ajuda');
 const avancar = id('avancar');
 
 let banco;
+let temaEscolhido = todos;
 let partida;
 let indice;
 let respostas;
@@ -40,10 +48,20 @@ function embaralhar(lista) {
   return copia;
 }
 
+function doTema(item, tema) {
+  return tema === todos || item.tema === tema;
+}
+
+function contar(tema) {
+  return Object.keys(niveis).reduce((soma, nivel) =>
+    soma + banco[nivel].filter(item => doTema(item, tema)).length, 0);
+}
+
 function sortearPartida() {
   return Object.keys(niveis).flatMap(nivel =>
-    embaralhar(banco[nivel]).slice(0, porNivel).map(item => ({
+    embaralhar(banco[nivel].filter(item => doTema(item, temaEscolhido))).slice(0, porNivel).map(item => ({
       nivel,
+      tema: item.tema,
       pergunta: item.pergunta,
       explicacao: item.explicacao,
       alternativas: embaralhar(item.opcoes.map((texto, i) => ({
@@ -53,11 +71,36 @@ function sortearPartida() {
   );
 }
 
+function criarPeriodo(tema, nome, datas) {
+  const botao = document.createElement('button');
+  const titulo = document.createElement('strong');
+  const detalhe = document.createElement('span');
+  botao.className = 'periodo' + (tema === todos ? ' todos' : '');
+  botao.dataset.tema = tema;
+  titulo.textContent = nome;
+  detalhe.textContent = datas + ' · ' + contar(tema) + ' perguntas';
+  botao.append(titulo, detalhe);
+  botao.addEventListener('click', () => {
+    temaEscolhido = tema;
+    iniciar();
+  });
+  return botao;
+}
+
+function mostrarInicio() {
+  id('jogo').hidden = true;
+  id('resultado').hidden = true;
+  id('inicio').hidden = false;
+  id('titulo-inicio').focus({ preventScroll: true });
+  window.scrollTo(0, 0);
+}
+
 function iniciar() {
   partida = sortearPartida();
   indice = 0;
   respostas = [];
   saldo = limiteAjudas;
+  id('inicio').hidden = true;
   id('resultado').hidden = true;
   id('jogo').hidden = false;
   id('progresso').replaceChildren(...partida.map(() => document.createElement('span')));
@@ -87,6 +130,7 @@ function exibirPergunta() {
   id('contador').textContent = 'Pergunta ' + (indice + 1) + ' de ' + partida.length;
   id('nivel').textContent = niveis[atual.nivel];
   id('nivel').className = atual.nivel;
+  id('tema').textContent = temas[atual.tema].nome;
   id('pergunta').textContent = atual.pergunta;
   id('retorno').hidden = true;
   id('controles').hidden = false;
@@ -162,6 +206,8 @@ function finalizar() {
   const pontos = respostas.filter(Boolean).length;
   id('titulo-final').textContent = pontos === partida.length ? 'Você acertou todas!' : 'Fim de partida';
   id('total').textContent = 'Você acertou ' + pontos + ' de ' + partida.length + ' perguntas.';
+  id('periodo-final').textContent = 'Período: ' +
+    (temaEscolhido === todos ? 'todos os períodos' : temas[temaEscolhido].nome);
   id('desempenho').replaceChildren(...Object.entries(niveis).map(([nivel, nome]) => {
     const linha = document.createElement('li');
     const pontosNivel = partida.filter((item, i) => item.nivel === nivel && respostas[i]).length;
@@ -181,6 +227,7 @@ avancar.addEventListener('click', () => {
   else exibirPergunta();
 });
 id('repetir').addEventListener('click', iniciar);
+id('trocar').addEventListener('click', mostrarInicio);
 id('regras').addEventListener('click', () => id('instrucoes').showModal());
 id('reiniciar').addEventListener('click', () => {
   id('confirmacao').returnValue = '';
@@ -188,12 +235,17 @@ id('reiniciar').addEventListener('click', () => {
 });
 id('confirmacao').addEventListener('close', evento => {
   if (evento.target.returnValue === 'reiniciar') iniciar();
+  else if (evento.target.returnValue === 'trocar') mostrarInicio();
 });
 
 carregarBanco().then(dados => {
   banco = dados;
-  iniciar();
+  id('periodos').replaceChildren(
+    criarPeriodo(todos, 'Todos os períodos', 'Perguntas misturadas'),
+    ...Object.entries(temas).map(([tema, { nome, datas }]) => criarPeriodo(tema, nome, datas))
+  );
   id('carregando').hidden = true;
+  mostrarInicio();
 }).catch(erro => {
   console.error(erro);
   id('carregando').textContent = 'Não foi possível carregar as perguntas. Confira os arquivos do jogo e recarregue a página.';

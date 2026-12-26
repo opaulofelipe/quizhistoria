@@ -258,10 +258,11 @@ button:active:enabled { transform: translateY(1px); }
 .negativo { color: var(--erro); }
 #avancar { flex: none; scroll-margin-block-end: 2rem; }
 #avancar svg { width: 1.15rem; }
-#resultado, #carregando { text-align: center; }
+#resultado, #carregando, #inicio { text-align: center; }
 #resultado > .icone { width: 4rem; height: 4rem; }
 #resultado h2 { margin: .7rem 0 .4rem; font-weight: bold; }
 #total { font-size: 1.2rem; }
+#periodo-final { color: #7a6b57; margin-top: .2rem; }
 #desempenho {
   list-style: none;
   max-width: 21rem;
@@ -271,15 +272,56 @@ button:active:enabled { transform: translateY(1px); }
 }
 li { padding: .92rem .6rem; border-bottom: 1px solid var(--bordas); }
 #resultado .principal svg { color: #fadd9c; }
+.acoes { display: flex; flex-wrap: wrap; justify-content: center; gap: .9rem; }
+.acoes .cancelar { padding-inline: 1.1rem; }
+#inicio h2 { font-weight: bold; }
+#inicio > p { color: #6b5f50; margin: .45rem 0 1.5rem; }
+#periodos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; }
+.periodo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .2rem;
+  text-align: left;
+  padding: .9rem 1.05rem;
+  border: 1px solid var(--bordas);
+  border-radius: .8rem;
+  background: #fffefa;
+  box-shadow: 0 2px 3px #6040170a;
+}
+.periodo strong { font: 700 1.2rem/1.2 var(--serifa); letter-spacing: -.01em; }
+.periodo span { font-size: .86rem; color: #7a6b57; }
+.periodo.todos {
+  grid-column: 1 / -1;
+  align-items: center;
+  text-align: center;
+  background: var(--tinta);
+  border-color: var(--tinta);
+  color: white;
+  box-shadow: 0 3px 6px #182c421a;
+}
+.periodo.todos span { color: #e9dcc3; }
+#tema {
+  margin-top: 1.15rem;
+  text-align: center;
+  font-size: .76rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--dourado);
+}
+#tema + #pergunta { margin-top: .4rem; }
 dialog { width: min(28rem, 94vw); padding: 2rem; }
 dialog::backdrop { background: #172c3cd1; }
 dialog h2 { font-size: 1.65rem; font-weight: bold; }
 dialog p { margin: 1rem 0; }
-form { gap: .9rem; margin-top: 1.5rem; justify-content: center; }
+form { gap: .9rem; margin-top: 1.5rem; justify-content: center; flex-wrap: wrap; }
 .cancelar { padding: .65rem; }
 @media (hover:hover) {
   .opcao:hover:enabled { background: #fcf4e2; border-color: #b88b44; box-shadow: 0 2px 6px #60401714; }
   .opcao:hover:enabled .letra { background: #a7752b; color: white; border-color: #a7752b; }
+  .periodo:hover { background: #fcf4e2; border-color: #b88b44; box-shadow: 0 2px 6px #60401714; }
+  .periodo.todos:hover { background: #254863; border-color: #254863; }
   .principal:hover:enabled { background: #254863; }
   .secundario:hover, .cancelar:hover { background: #efe7d8; color: var(--tinta); }
 }
@@ -329,6 +371,12 @@ form { gap: .9rem; margin-top: 1.5rem; justify-content: center; }
   #retorno { flex-direction: column; gap: .9rem; }
   #explicacao { font-size: .93rem; }
   #avancar { width: 100%; }
+  #tema { margin-top: .95rem; }
+  .periodo { padding: .75rem .85rem; }
+  .periodo strong { font-size: 1.08rem; }
+}
+@media (max-width: 520px) {
+  #periodos { grid-template-columns: 1fr; }
 }
 @media (max-width: 370px) {
   main { padding-inline: .5rem; }
@@ -353,6 +401,7 @@ form { gap: .9rem; margin-top: 1.5rem; justify-content: center; }
   h1 { font-size: 1.8rem; min-height: 0; margin-bottom: .4rem; padding: 0; }
   .cartao { width: min(100%, 42rem); padding: 1rem 1.35rem; }
   #progresso { margin-top: .5rem; }
+  #tema { margin-top: .5rem; }
   #pergunta { font-size: 1.28rem; margin: .7rem 0; }
   #opcoes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
   .opcao { padding: .4rem .6rem; gap: .5rem; min-height: 2.9rem; font-size: .94rem; }
