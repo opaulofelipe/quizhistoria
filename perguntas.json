@@ -1,171 +1,7 @@
 {
   "facil": [
     {
-      "pergunta": "De qual país o Brasil se tornou independente em 1822?",
-      "opcoes": [
-        "Inglaterra",
-        "Espanha",
-        "Portugal",
-        "França"
-      ],
-      "correta": 2,
-      "explicacao": "O rompimento com Portugal deu origem ao Império do Brasil, governado por D. Pedro I."
-    },
-    {
-      "pergunta": "Quem comandou a frota portuguesa que chegou ao litoral da Bahia em 1500?",
-      "opcoes": [
-        "Vasco da Gama",
-        "Pedro Álvares Cabral",
-        "Fernão de Magalhães",
-        "Cristóvão Colombo"
-      ],
-      "correta": 1,
-      "explicacao": "A frota de Cabral seguia para a Índia quando avistou o Monte Pascoal, em 22 de abril."
-    },
-    {
-      "pergunta": "Qual lei aboliu a escravidão no Brasil em 1888?",
-      "opcoes": [
-        "Lei de Terras",
-        "Lei dos Sexagenários",
-        "Lei do Ventre Livre",
-        "Lei Áurea"
-      ],
-      "correta": 3,
-      "explicacao": "A princesa Isabel assinou a lei em 13 de maio, após décadas de resistência e mobilização abolicionista."
-    },
-    {
-      "pergunta": "Qual era a capital do Brasil imediatamente antes de Brasília?",
-      "opcoes": [
-        "Rio de Janeiro",
-        "Belo Horizonte",
-        "Salvador",
-        "São Paulo"
-      ],
-      "correta": 0,
-      "explicacao": "O Rio de Janeiro foi a sede do governo até a inauguração de Brasília, em 21 de abril de 1960."
-    },
-    {
-      "pergunta": "Qual era o apelido de Joaquim José da Silva Xavier, participante da Inconfidência Mineira?",
-      "opcoes": [
-        "Lampião",
-        "Caramuru",
-        "Tiradentes",
-        "Aleijadinho"
-      ],
-      "correta": 2,
-      "explicacao": "Joaquim trabalhou como dentista, ofício que lhe rendeu o apelido de Tiradentes."
-    },
-    {
-      "pergunta": "Quem foi o último imperador do Brasil?",
-      "opcoes": [
-        "D. João VI",
-        "D. Pedro I",
-        "D. Pedro II",
-        "D. Manuel I"
-      ],
-      "correta": 2,
-      "explicacao": "D. Pedro II perdeu o trono em 1889, com a Proclamação da República."
-    },
-    {
-      "pergunta": "Em que ano o Brasil deixou de ser uma monarquia e se tornou uma república?",
-      "opcoes": [
-        "1930",
-        "1808",
-        "1889",
-        "1822"
-      ],
-      "correta": 2,
-      "explicacao": "Em 15 de novembro de 1889, um movimento militar derrubou o governo imperial."
-    },
-    {
-      "pergunta": "Que planta abastecia os engenhos de açúcar do Brasil colonial?",
-      "opcoes": [
-        "Beterraba",
-        "Soja",
-        "Mandioca",
-        "Cana-de-açúcar"
-      ],
-      "correta": 3,
-      "explicacao": "Nos engenhos, a moenda esmagava a cana para extrair o caldo que seria cozido até virar açúcar."
-    },
-    {
-      "pergunta": "Qual líder negro é símbolo da resistência do Quilombo dos Palmares?",
-      "opcoes": [
-        "José do Patrocínio",
-        "Zumbi",
-        "João Cândido",
-        "Machado de Assis"
-      ],
-      "correta": 1,
-      "explicacao": "Zumbi liderou a resistência dos palmarinos e foi morto em 20 de novembro de 1695."
-    },
-    {
-      "pergunta": "Qual presidente brasileiro inaugurou Brasília em 1960?",
-      "opcoes": [
-        "Jânio Quadros",
-        "Getúlio Vargas",
-        "João Goulart",
-        "Juscelino Kubitschek"
-      ],
-      "correta": 3,
-      "explicacao": "A construção da nova capital no interior do país foi uma das principais obras do governo JK."
-    },
-    {
-      "pergunta": "O que os manifestantes da campanha Diretas Já reivindicavam?",
-      "opcoes": [
-        "Criação de uma nova capital",
-        "Fim do voto secreto",
-        "Retorno da monarquia",
-        "Voto direto para presidente"
-      ],
-      "correta": 3,
-      "explicacao": "Em 1983 e 1984, multidões foram às ruas para exigir o direito de escolher o presidente nas urnas."
-    },
-    {
-      "pergunta": "Qual país europeu transferiu sua corte para o Brasil em 1808?",
-      "opcoes": [
-        "Espanha",
-        "França",
-        "Portugal",
-        "Itália"
-      ],
-      "correta": 2,
-      "explicacao": "A família real portuguesa deixou Lisboa diante do avanço das tropas de Napoleão."
-    },
-    {
-      "pergunta": "Que metal atraiu milhares de pessoas a Minas Gerais no fim do século XVII?",
-      "opcoes": [
-        "Ferro",
-        "Ouro",
-        "Cobre",
-        "Estanho"
-      ],
-      "correta": 1,
-      "explicacao": "A descoberta de ouro nos rios da região deu origem a núcleos urbanos como Vila Rica, atual Ouro Preto."
-    },
-    {
-      "pergunta": "Qual produto agrícola impulsionou a economia do Vale do Paraíba no século XIX?",
-      "opcoes": [
-        "Vinho",
-        "Mate",
-        "Café",
-        "Chá"
-      ],
-      "correta": 2,
-      "explicacao": "O cultivo do café se expandiu pelo vale, sustentado em grande parte pelo trabalho de pessoas escravizadas."
-    },
-    {
-      "pergunta": "Qual foi a primeira capital do Brasil colonial, sede do governo-geral em 1549?",
-      "opcoes": [
-        "São Luís",
-        "Recife",
-        "Salvador",
-        "Rio de Janeiro"
-      ],
-      "correta": 2,
-      "explicacao": "Tomé de Sousa fundou Salvador, na Bahia, para instalar o governo-geral da colônia."
-    },
-    {
+      "tema": "antiguidade",
       "pergunta": "Que povo construiu as grandes pirâmides de Gizé?",
       "opcoes": [
         "Egípcios",
@@ -177,6 +13,7 @@
       "explicacao": "As pirâmides de Gizé abrigavam as sepulturas de faraós como Quéops, Quéfren e Miquerinos."
     },
     {
+      "tema": "antiguidade",
       "pergunta": "Às margens de qual rio se desenvolveu a antiga civilização egípcia?",
       "opcoes": [
         "Nilo",
@@ -188,6 +25,7 @@
       "explicacao": "As cheias do Nilo depositavam sedimentos férteis nas margens, favorecendo a agricultura."
     },
     {
+      "tema": "antiguidade",
       "pergunta": "Em qual cidade da Antiguidade ficava o Coliseu?",
       "opcoes": [
         "Alexandria",
@@ -199,6 +37,7 @@
       "explicacao": "O anfiteatro romano recebeu lutas de gladiadores, caçadas e outros espetáculos públicos."
     },
     {
+      "tema": "antiguidade",
       "pergunta": "Em qual civilização surgiram os Jogos Olímpicos da Antiguidade?",
       "opcoes": [
         "Egípcia",
@@ -210,6 +49,7 @@
       "explicacao": "Atletas de várias cidades gregas competiam em Olímpia durante um festival dedicado a Zeus."
     },
     {
+      "tema": "antiguidade",
       "pergunta": "Qual cidade grega ficou conhecida por sua democracia na Antiguidade?",
       "opcoes": [
         "Esparta",
@@ -221,6 +61,7 @@
       "explicacao": "Em Atenas, os cidadãos votavam nas assembleias. Mulheres, estrangeiros e pessoas escravizadas ficavam de fora."
     },
     {
+      "tema": "antiguidade",
       "pergunta": "Como se chama a escrita com figuras e sinais encontrada em templos do Egito antigo?",
       "opcoes": [
         "Rúnica",
@@ -232,17 +73,7 @@
       "explicacao": "Os hieróglifos egípcios podiam representar sons, palavras ou indicar a categoria de uma palavra."
     },
     {
-      "pergunta": "Qual povo dos Andes construiu Machu Picchu?",
-      "opcoes": [
-        "Olmecas",
-        "Astecas",
-        "Maias",
-        "Incas"
-      ],
-      "correta": 3,
-      "explicacao": "Os incas ergueram Machu Picchu no século XV, nas montanhas do atual Peru."
-    },
-    {
+      "tema": "antiguidade",
       "pergunta": "Em qual país foi construída a Grande Muralha para defender a fronteira norte?",
       "opcoes": [
         "Coreia do Sul",
@@ -254,281 +85,7 @@
       "explicacao": "Diferentes dinastias chinesas construíram e conectaram fortificações ao longo de muitos séculos."
     },
     {
-      "pergunta": "Como eram chamados os guerreiros do Japão feudal que serviam aos grandes senhores?",
-      "opcoes": [
-        "Legionários",
-        "Vikings",
-        "Gladiadores",
-        "Samurais"
-      ],
-      "correta": 3,
-      "explicacao": "Os samurais formavam uma elite guerreira que também exerceu funções de governo."
-    },
-    {
-      "pergunta": "Qual região da Europa foi o principal ponto de partida das expedições vikings?",
-      "opcoes": [
-        "Península Ibérica",
-        "Península Itálica",
-        "Escandinávia",
-        "Bálcãs"
-      ],
-      "correta": 2,
-      "explicacao": "Navegadores das atuais Dinamarca, Noruega e Suécia viajaram para comerciar, saquear e fundar povoados."
-    },
-    {
-      "pergunta": "Que epidemia matou milhões de europeus no século XIV?",
-      "opcoes": [
-        "Gripe de Hong Kong",
-        "Peste Negra",
-        "Gripe asiática",
-        "Gripe espanhola"
-      ],
-      "correta": 1,
-      "explicacao": "A peste atingiu a Europa em larga escala a partir de 1347 e também devastou regiões da Ásia e da África."
-    },
-    {
-      "pergunta": "Qual navegador chegou ao Caribe em 1492 a serviço dos reis da Espanha?",
-      "opcoes": [
-        "Cristóvão Colombo",
-        "Bartolomeu Dias",
-        "Vasco da Gama",
-        "Pedro Álvares Cabral"
-      ],
-      "correta": 0,
-      "explicacao": "Colombo atravessou o Atlântico em busca de um caminho para a Ásia e chegou a ilhas já habitadas."
-    },
-    {
-      "pergunta": "Qual artista do Renascimento pintou a Mona Lisa?",
-      "opcoes": [
-        "Leonardo da Vinci",
-        "Rafael",
-        "Michelangelo",
-        "Sandro Botticelli"
-      ],
-      "correta": 0,
-      "explicacao": "Leonardo iniciou o retrato no começo do século XVI. A obra está hoje no Museu do Louvre, em Paris."
-    },
-    {
-      "pergunta": "Em qual país uma multidão tomou a Bastilha em 14 de julho de 1789?",
-      "opcoes": [
-        "Inglaterra",
-        "França",
-        "Alemanha",
-        "Rússia"
-      ],
-      "correta": 1,
-      "explicacao": "A tomada da prisão em Paris tornou-se um dos símbolos da Revolução Francesa."
-    },
-    {
-      "pergunta": "Quem foi coroado imperador dos franceses em 1804?",
-      "opcoes": [
-        "Maximilien Robespierre",
-        "Napoleão Bonaparte",
-        "Charles de Gaulle",
-        "Luís XVI"
-      ],
-      "correta": 1,
-      "explicacao": "Napoleão já governava como primeiro-cônsul quando recebeu a coroa imperial em Paris."
-    },
-    {
-      "pergunta": "Em que país começou a Revolução Industrial no século XVIII?",
-      "opcoes": [
-        "Espanha",
-        "Grã-Bretanha",
-        "Portugal",
-        "Itália"
-      ],
-      "correta": 1,
-      "explicacao": "A mecanização da indústria têxtil e a expansão do uso do carvão transformaram a produção britânica."
-    },
-    {
-      "pergunta": "Quem foi o primeiro presidente dos Estados Unidos?",
-      "opcoes": [
-        "Thomas Jefferson",
-        "George Washington",
-        "Abraham Lincoln",
-        "Benjamin Franklin"
-      ],
-      "correta": 1,
-      "explicacao": "Washington comandou o exército das colônias na Guerra de Independência e assumiu a presidência em 1789."
-    },
-    {
-      "pergunta": "Que país adotou sua Declaração de Independência em 4 de julho de 1776?",
-      "opcoes": [
-        "Argentina",
-        "México",
-        "Estados Unidos",
-        "Canadá"
-      ],
-      "correta": 2,
-      "explicacao": "Representantes das Treze Colônias aprovaram a Declaração de Independência na Filadélfia."
-    },
-    {
-      "pergunta": "Em qual país ocorreu a Revolução de Outubro de 1917, liderada pelos bolcheviques?",
-      "opcoes": [
-        "China",
-        "Cuba",
-        "Rússia",
-        "França"
-      ],
-      "correta": 2,
-      "explicacao": "Os bolcheviques, liderados por Lenin, derrubaram o Governo Provisório em Petrogrado."
-    },
-    {
-      "pergunta": "Qual conflito mundial começou em 1914 e terminou em 1918?",
-      "opcoes": [
-        "Guerra dos Sete Anos",
-        "Segunda Guerra Mundial",
-        "Guerra Fria",
-        "Primeira Guerra Mundial"
-      ],
-      "correta": 3,
-      "explicacao": "O armistício de 11 de novembro de 1918 encerrou os combates na frente ocidental."
-    },
-    {
-      "pergunta": "Qual país europeu foi governado por Adolf Hitler entre 1933 e 1945?",
-      "opcoes": [
-        "França",
-        "Alemanha",
-        "Itália",
-        "Espanha"
-      ],
-      "correta": 1,
-      "explicacao": "Hitler foi nomeado chanceler em 1933 e transformou a Alemanha em uma ditadura nazista."
-    },
-    {
-      "pergunta": "A invasão de qual país pela Alemanha marcou o início da Segunda Guerra Mundial na Europa?",
-      "opcoes": [
-        "Bélgica",
-        "Noruega",
-        "Grécia",
-        "Polônia"
-      ],
-      "correta": 3,
-      "explicacao": "A Alemanha invadiu a Polônia em 1º de setembro de 1939. Dois dias depois, França e Reino Unido declararam guerra."
-    },
-    {
-      "pergunta": "Em que ano terminou a Segunda Guerra Mundial?",
-      "opcoes": [
-        "1945",
-        "1939",
-        "1918",
-        "1955"
-      ],
-      "correta": 0,
-      "explicacao": "A Alemanha se rendeu em maio de 1945. O Japão assinou a rendição em setembro do mesmo ano."
-    },
-    {
-      "pergunta": "Em qual país ficam Hiroshima e Nagasaki, cidades atingidas por bombas atômicas em 1945?",
-      "opcoes": [
-        "Japão",
-        "Vietnã",
-        "China",
-        "Alemanha"
-      ],
-      "correta": 0,
-      "explicacao": "Os Estados Unidos lançaram as bombas sobre Hiroshima em 6 de agosto e sobre Nagasaki no dia 9."
-    },
-    {
-      "pergunta": "Qual organização internacional foi criada em 1945 para promover a paz após a Segunda Guerra Mundial?",
-      "opcoes": [
-        "ONU",
-        "Mercosul",
-        "Otan",
-        "União Europeia"
-      ],
-      "correta": 0,
-      "explicacao": "A Organização das Nações Unidas surgiu com a entrada em vigor de sua Carta, em outubro de 1945."
-    },
-    {
-      "pergunta": "Que duas potências protagonizaram a Guerra Fria?",
-      "opcoes": [
-        "Estados Unidos e União Soviética",
-        "França e Alemanha",
-        "Reino Unido e Itália",
-        "China e Japão"
-      ],
-      "correta": 0,
-      "explicacao": "Washington e Moscou disputaram influência política, militar e tecnológica em diversas regiões do mundo."
-    },
-    {
-      "pergunta": "Qual cidade alemã foi dividida por um muro de 1961 a 1989?",
-      "opcoes": [
-        "Berlim",
-        "Frankfurt",
-        "Hamburgo",
-        "Munique"
-      ],
-      "correta": 0,
-      "explicacao": "O governo da Alemanha Oriental ergueu o muro para impedir a fuga de pessoas para Berlim Ocidental."
-    },
-    {
-      "pergunta": "Quem foi o primeiro ser humano a pisar na Lua?",
-      "opcoes": [
-        "Michael Collins",
-        "Buzz Aldrin",
-        "Yuri Gagarin",
-        "Neil Armstrong"
-      ],
-      "correta": 3,
-      "explicacao": "Em julho de 1969, Armstrong desceu do módulo lunar da Apollo 11 pouco antes de Aldrin."
-    },
-    {
-      "pergunta": "Em qual país Nelson Mandela combateu o apartheid?",
-      "opcoes": [
-        "Nigéria",
-        "Quênia",
-        "África do Sul",
-        "Egito"
-      ],
-      "correta": 2,
-      "explicacao": "Mandela lutou contra a segregação racial e foi eleito presidente da África do Sul em 1994."
-    },
-    {
-      "pergunta": "Qual líder defendeu a resistência não violenta na luta pela independência da Índia?",
-      "opcoes": [
-        "Mao Tsé-Tung",
-        "Fidel Castro",
-        "Ho Chi Minh",
-        "Mahatma Gandhi"
-      ],
-      "correta": 3,
-      "explicacao": "Gandhi organizou boicotes e protestos contra o domínio britânico, como a Marcha do Sal."
-    },
-    {
-      "pergunta": "Qual líder dos direitos civis fez o discurso conhecido como “Eu tenho um sonho” em 1963?",
-      "opcoes": [
-        "Nelson Mandela",
-        "Malcolm X",
-        "Martin Luther King Jr.",
-        "Barack Obama"
-      ],
-      "correta": 2,
-      "explicacao": "O discurso ocorreu em Washington, durante uma marcha por empregos e liberdade."
-    },
-    {
-      "pergunta": "Em qual ilha do Caribe uma revolução levou Fidel Castro ao poder em 1959?",
-      "opcoes": [
-        "Barbados",
-        "Porto Rico",
-        "Jamaica",
-        "Cuba"
-      ],
-      "correta": 3,
-      "explicacao": "A guerrilha comandada por Fidel Castro e outros revolucionários derrubou a ditadura de Fulgencio Batista."
-    },
-    {
-      "pergunta": "Como se chamava o transatlântico que afundou em sua viagem inaugural em 1912?",
-      "opcoes": [
-        "Titanic",
-        "Lusitania",
-        "Queen Mary",
-        "Britannic"
-      ],
-      "correta": 0,
-      "explicacao": "O Titanic atingiu um iceberg no Atlântico Norte durante a viagem de Southampton a Nova York."
-    },
-    {
+      "tema": "antiguidade",
       "pergunta": "Que nome se dá às pinturas feitas por povos pré-históricos em superfícies de rocha?",
       "opcoes": [
         "Iluminuras",
@@ -540,6 +97,991 @@
       "explicacao": "Na Serra da Capivara, no Piauí, há pinturas rupestres que representam pessoas, animais e cenas de caça."
     },
     {
+      "tema": "antiguidade",
+      "pergunta": "Que nome recebiam os reis do antigo Egito?",
+      "opcoes": [
+        "Faraós",
+        "Czares",
+        "Califas",
+        "Césares"
+      ],
+      "correta": 0,
+      "explicacao": "Considerados divinos, os faraós concentravam o poder político e religioso."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Qual processo os antigos egípcios usavam para preservar o corpo dos mortos?",
+      "opcoes": [
+        "Fossilização",
+        "Cremação",
+        "Mumificação",
+        "Petrificação"
+      ],
+      "correta": 2,
+      "explicacao": "Eles acreditavam que o corpo precisava ser conservado para a vida após a morte."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Segundo a lenda, quem foram os gêmeos fundadores de Roma?",
+      "opcoes": [
+        "Caim e Abel",
+        "Rômulo e Remo",
+        "Apolo e Ártemis",
+        "Castor e Pólux"
+      ],
+      "correta": 1,
+      "explicacao": "A lenda conta que foram amamentados por uma loba; a fundação é datada tradicionalmente em 753 a.C."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "De qual língua dos antigos romanos derivam o português, o espanhol e o italiano?",
+      "opcoes": [
+        "Latim",
+        "Aramaico",
+        "Hebraico",
+        "Grego"
+      ],
+      "correta": 0,
+      "explicacao": "As línguas românicas se formaram a partir do latim falado no dia a dia das províncias do Império."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Qual líder romano foi assassinado durante uma sessão do Senado nos Idos de Março de 44 a.C.?",
+      "opcoes": [
+        "Nero",
+        "Júlio César",
+        "Marco Antônio",
+        "Augusto"
+      ],
+      "correta": 1,
+      "explicacao": "Conspiradores como Bruto e Cássio temiam o poder pessoal que ele acumulara como ditador."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Quem foi o primeiro imperador de Roma?",
+      "opcoes": [
+        "Júlio César",
+        "Augusto",
+        "Nero",
+        "Constantino"
+      ],
+      "correta": 1,
+      "explicacao": "Otaviano recebeu do Senado o título de Augusto em 27 a.C., dando início ao Império."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Na mitologia grega, quem era o rei dos deuses do Olimpo?",
+      "opcoes": [
+        "Hades",
+        "Apolo",
+        "Poseidon",
+        "Zeus"
+      ],
+      "correta": 3,
+      "explicacao": "Senhor do céu e do trovão, Zeus era identificado pelos romanos com Júpiter."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "A maior parte da antiga Mesopotâmia corresponde ao território de qual país atual?",
+      "opcoes": [
+        "Iraque",
+        "Índia",
+        "Egito",
+        "Grécia"
+      ],
+      "correta": 0,
+      "explicacao": "A região entre os rios Tigre e Eufrates fica majoritariamente no atual Iraque."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Qual filósofo grego foi condenado a beber cicuta em Atenas?",
+      "opcoes": [
+        "Aristóteles",
+        "Pitágoras",
+        "Sócrates",
+        "Platão"
+      ],
+      "correta": 2,
+      "explicacao": "Acusado de corromper a juventude e desrespeitar os deuses da cidade, foi condenado em 399 a.C."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Quais poemas épicos atribuídos a Homero narram a Guerra de Troia e o retorno de Ulisses?",
+      "opcoes": [
+        "Os Lusíadas e Eneida",
+        "Eneida e Metamorfoses",
+        "Ilíada e Odisseia",
+        "Mahabharata e Ramayana"
+      ],
+      "correta": 2,
+      "explicacao": "A Ilíada trata de episódios da Guerra de Troia; a Odisseia, da longa viagem de volta de Odisseu, o Ulisses dos romanos."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Qual religião surgiu na Judeia sob domínio romano, a partir dos ensinamentos de Jesus de Nazaré?",
+      "opcoes": [
+        "Islamismo",
+        "Budismo",
+        "Hinduísmo",
+        "Cristianismo"
+      ],
+      "correta": 3,
+      "explicacao": "Perseguido em alguns momentos, o cristianismo tornou-se a religião oficial do Império no fim do século IV."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Qual cidade grega era famosa pela rígida formação militar de seus cidadãos?",
+      "opcoes": [
+        "Corinto",
+        "Tebas",
+        "Atenas",
+        "Esparta"
+      ],
+      "correta": 3,
+      "explicacao": "Os meninos espartanos eram treinados pelo Estado desde os sete anos de idade."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Como se chama o período da Pré-História em que surgiram a agricultura e a domesticação de animais?",
+      "opcoes": [
+        "Paleolítico",
+        "Neolítico",
+        "Mesozoico",
+        "Idade do Ferro"
+      ],
+      "correta": 1,
+      "explicacao": "Também chamado de Idade da Pedra Polida, o Neolítico marcou a sedentarização de muitos grupos humanos."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Qual povo dos Andes construiu Machu Picchu?",
+      "opcoes": [
+        "Olmecas",
+        "Astecas",
+        "Maias",
+        "Incas"
+      ],
+      "correta": 3,
+      "explicacao": "Os incas ergueram Machu Picchu no século XV, nas montanhas do atual Peru."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Como eram chamados os guerreiros do Japão feudal que serviam aos grandes senhores?",
+      "opcoes": [
+        "Legionários",
+        "Vikings",
+        "Gladiadores",
+        "Samurais"
+      ],
+      "correta": 3,
+      "explicacao": "Os samurais formavam uma elite guerreira que também exerceu funções de governo."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Qual região da Europa foi o principal ponto de partida das expedições vikings?",
+      "opcoes": [
+        "Península Ibérica",
+        "Península Itálica",
+        "Escandinávia",
+        "Bálcãs"
+      ],
+      "correta": 2,
+      "explicacao": "Navegadores das atuais Dinamarca, Noruega e Suécia viajaram para comerciar, saquear e fundar povoados."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Que epidemia matou milhões de europeus no século XIV?",
+      "opcoes": [
+        "Gripe de Hong Kong",
+        "Peste Negra",
+        "Gripe asiática",
+        "Gripe espanhola"
+      ],
+      "correta": 1,
+      "explicacao": "A peste atingiu a Europa em larga escala a partir de 1347 e também devastou regiões da Ásia e da África."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Que nome se dá ao sistema da Europa medieval baseado na relação entre senhores e servos?",
+      "opcoes": [
+        "Absolutismo",
+        "Feudalismo",
+        "Mercantilismo",
+        "Capitalismo"
+      ],
+      "correta": 1,
+      "explicacao": "No feudalismo, a terra era a principal riqueza, e os servos deviam obrigações ao senhor feudal."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Como eram chamadas as expedições militares cristãs à Terra Santa entre os séculos XI e XIII?",
+      "opcoes": [
+        "Bandeiras",
+        "Cruzadas",
+        "Entradas",
+        "Missões"
+      ],
+      "correta": 1,
+      "explicacao": "As expedições criaram reinos cristãos no Oriente Próximo por um tempo e intensificaram o comércio com o Oriente."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Qual instituição tinha grande poder religioso e cultural na Europa medieval?",
+      "opcoes": [
+        "Companhia das Índias",
+        "Igreja Católica",
+        "Parlamento Europeu",
+        "Liga das Nações"
+      ],
+      "correta": 1,
+      "explicacao": "A Igreja reunia muitas terras, controlava boa parte da educação e influenciava reis e senhores."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Que construção fortificada servia de residência e defesa aos senhores feudais?",
+      "opcoes": [
+        "Zigurate",
+        "Castelo",
+        "Mosteiro",
+        "Pagode"
+      ],
+      "correta": 1,
+      "explicacao": "Muralhas, torres e fossos protegiam os castelos, que abrigavam soldados e camponeses em caso de ataque."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Qual religião foi fundada por Maomé na Península Arábica no século VII?",
+      "opcoes": [
+        "Judaísmo",
+        "Islamismo",
+        "Budismo",
+        "Cristianismo"
+      ],
+      "correta": 1,
+      "explicacao": "O islã se expandiu rapidamente nos séculos seguintes, do norte da África à Ásia Central."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Qual é o livro sagrado do islamismo?",
+      "opcoes": [
+        "Torá",
+        "Alcorão",
+        "Vedas",
+        "Bíblia"
+      ],
+      "correta": 1,
+      "explicacao": "Para os muçulmanos, o Alcorão reúne as revelações recebidas por Maomé, escritas em árabe."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Quem era o lendário rei britânico dos cavaleiros da Távola Redonda?",
+      "opcoes": [
+        "Ricardo Coração de Leão",
+        "Carlos Magno",
+        "Guilherme, o Conquistador",
+        "Rei Artur"
+      ],
+      "correta": 3,
+      "explicacao": "As lendas arturianas, com Merlim e a busca pelo Santo Graal, se popularizaram na literatura medieval."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Como se chamavam os camponeses presos à terra do senhor feudal?",
+      "opcoes": [
+        "Cavaleiros",
+        "Servos",
+        "Clérigos",
+        "Burgueses"
+      ],
+      "correta": 1,
+      "explicacao": "Os servos não podiam abandonar o feudo e pagavam obrigações como a corveia e a talha."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Qual viajante veneziano relatou suas viagens à corte de Kublai Khan, na China?",
+      "opcoes": [
+        "Américo Vespúcio",
+        "Vasco da Gama",
+        "Marco Polo",
+        "Ibn Battuta"
+      ],
+      "correta": 2,
+      "explicacao": "O Livro das Maravilhas, ditado por volta de 1298, despertou o interesse europeu pelo Oriente."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Qual líder unificou as tribos mongóis e deu início a um dos maiores impérios da história?",
+      "opcoes": [
+        "Tamerlão",
+        "Saladino",
+        "Gengis Khan",
+        "Átila"
+      ],
+      "correta": 2,
+      "explicacao": "Proclamado grande khan em 1206, iniciou conquistas que seus sucessores estenderam da China à Europa Oriental."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Que povo invadiu a Península Ibérica em 711 e permaneceu ali por quase oito séculos?",
+      "opcoes": [
+        "Hunos",
+        "Mongóis",
+        "Vikings",
+        "Muçulmanos"
+      ],
+      "correta": 3,
+      "explicacao": "Vindos do norte da África, os muçulmanos, chamados de mouros pelos cristãos, dominaram grande parte da região."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Em que ano caiu o Império Romano do Ocidente, marco tradicional do início da Idade Média?",
+      "opcoes": [
+        "800",
+        "1492",
+        "1453",
+        "476"
+      ],
+      "correta": 3,
+      "explicacao": "O chefe germânico Odoacro depôs Rômulo Augusto, o último imperador do Ocidente."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Qual estilo arquitetônico medieval se destaca por arcos ogivais, vitrais e catedrais muito altas?",
+      "opcoes": [
+        "Barroco",
+        "Românico",
+        "Neoclássico",
+        "Gótico"
+      ],
+      "correta": 3,
+      "explicacao": "Surgido na França no século XII, o gótico aparece em catedrais como as de Chartres e Colônia."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Em qual cidade fica a catedral de Notre-Dame, cuja construção começou em 1163?",
+      "opcoes": [
+        "Londres",
+        "Paris",
+        "Madri",
+        "Roma"
+      ],
+      "correta": 1,
+      "explicacao": "A catedral levou quase dois séculos para ser concluída e passou por restauração após o incêndio de 2019."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Quem copiava livros à mão nos mosteiros medievais, antes da imprensa?",
+      "opcoes": [
+        "Monges copistas",
+        "Burgueses",
+        "Escribas egípcios",
+        "Trovadores"
+      ],
+      "correta": 0,
+      "explicacao": "Nos scriptoria dos mosteiros, monges preservaram textos religiosos e obras da Antiguidade clássica."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Como se chamavam os poetas e músicos que cantavam o amor cortês nas cortes medievais?",
+      "opcoes": [
+        "Gladiadores",
+        "Trovadores",
+        "Bandeirantes",
+        "Samurais"
+      ],
+      "correta": 1,
+      "explicacao": "Surgidos no sul da França no século XI, influenciaram a poesia galego-portuguesa."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Quem comandou a frota portuguesa que chegou ao litoral da Bahia em 1500?",
+      "opcoes": [
+        "Vasco da Gama",
+        "Pedro Álvares Cabral",
+        "Fernão de Magalhães",
+        "Cristóvão Colombo"
+      ],
+      "correta": 1,
+      "explicacao": "A frota de Cabral seguia para a Índia quando avistou o Monte Pascoal, em 22 de abril."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Qual era o apelido de Joaquim José da Silva Xavier, participante da Inconfidência Mineira?",
+      "opcoes": [
+        "Lampião",
+        "Caramuru",
+        "Tiradentes",
+        "Aleijadinho"
+      ],
+      "correta": 2,
+      "explicacao": "Joaquim trabalhou como dentista, ofício que lhe rendeu o apelido de Tiradentes."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Que planta abastecia os engenhos de açúcar do Brasil colonial?",
+      "opcoes": [
+        "Beterraba",
+        "Soja",
+        "Mandioca",
+        "Cana-de-açúcar"
+      ],
+      "correta": 3,
+      "explicacao": "Nos engenhos, a moenda esmagava a cana para extrair o caldo que seria cozido até virar açúcar."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Qual líder negro é símbolo da resistência do Quilombo dos Palmares?",
+      "opcoes": [
+        "José do Patrocínio",
+        "Zumbi",
+        "João Cândido",
+        "Machado de Assis"
+      ],
+      "correta": 1,
+      "explicacao": "Zumbi liderou a resistência dos palmarinos e foi morto em 20 de novembro de 1695."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Que metal atraiu milhares de pessoas a Minas Gerais no fim do século XVII?",
+      "opcoes": [
+        "Ferro",
+        "Ouro",
+        "Cobre",
+        "Estanho"
+      ],
+      "correta": 1,
+      "explicacao": "A descoberta de ouro nos rios da região deu origem a núcleos urbanos como Vila Rica, atual Ouro Preto."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Qual foi a primeira capital do Brasil colonial, sede do governo-geral em 1549?",
+      "opcoes": [
+        "São Luís",
+        "Recife",
+        "Salvador",
+        "Rio de Janeiro"
+      ],
+      "correta": 2,
+      "explicacao": "Tomé de Sousa fundou Salvador, na Bahia, para instalar o governo-geral da colônia."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Qual navegador chegou ao Caribe em 1492 a serviço dos reis da Espanha?",
+      "opcoes": [
+        "Cristóvão Colombo",
+        "Bartolomeu Dias",
+        "Vasco da Gama",
+        "Pedro Álvares Cabral"
+      ],
+      "correta": 0,
+      "explicacao": "Colombo atravessou o Atlântico em busca de um caminho para a Ásia e chegou a ilhas já habitadas."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Qual artista do Renascimento pintou a Mona Lisa?",
+      "opcoes": [
+        "Leonardo da Vinci",
+        "Rafael",
+        "Michelangelo",
+        "Sandro Botticelli"
+      ],
+      "correta": 0,
+      "explicacao": "Leonardo iniciou o retrato no começo do século XVI. A obra está hoje no Museu do Louvre, em Paris."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Em que país começou a Revolução Industrial no século XVIII?",
+      "opcoes": [
+        "Espanha",
+        "Grã-Bretanha",
+        "Portugal",
+        "Itália"
+      ],
+      "correta": 1,
+      "explicacao": "A mecanização da indústria têxtil e a expansão do uso do carvão transformaram a produção britânica."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Que país adotou sua Declaração de Independência em 4 de julho de 1776?",
+      "opcoes": [
+        "Argentina",
+        "México",
+        "Estados Unidos",
+        "Canadá"
+      ],
+      "correta": 2,
+      "explicacao": "Representantes das Treze Colônias aprovaram a Declaração de Independência na Filadélfia."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Que movimento cultural dos séculos XV e XVI valorizou a cultura greco-romana e o ser humano?",
+      "opcoes": [
+        "Renascimento",
+        "Iluminismo",
+        "Romantismo",
+        "Barroco"
+      ],
+      "correta": 0,
+      "explicacao": "Nascido nas cidades italianas, o Renascimento difundiu o humanismo e transformou as artes e as ciências."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Quem pintou o teto da Capela Sistina, no Vaticano?",
+      "opcoes": [
+        "Michelangelo",
+        "Rafael",
+        "Leonardo da Vinci",
+        "Donatello"
+      ],
+      "correta": 0,
+      "explicacao": "Michelangelo trabalhou no teto entre 1508 e 1512, a pedido do papa Júlio II."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Qual navegador português iniciou, a serviço da Espanha, a primeira viagem de volta ao mundo, em 1519?",
+      "opcoes": [
+        "Fernão de Magalhães",
+        "Pedro Álvares Cabral",
+        "Bartolomeu Dias",
+        "Américo Vespúcio"
+      ],
+      "correta": 0,
+      "explicacao": "Magalhães morreu nas Filipinas em 1521; Juan Sebastián Elcano concluiu a viagem em 1522."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Que grupo de povos indígenas habitava grande parte do litoral brasileiro em 1500?",
+      "opcoes": [
+        "Incas",
+        "Tupis",
+        "Maias",
+        "Astecas"
+      ],
+      "correta": 1,
+      "explicacao": "Povos tupis, como tupinambás e tupiniquins, foram os primeiros a ter contato com os portugueses."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Quem eram os bandeirantes no Brasil colonial?",
+      "opcoes": [
+        "Soldados da guarda do rei",
+        "Jesuítas que catequizavam indígenas",
+        "Sertanistas paulistas que exploravam o interior",
+        "Comerciantes holandeses de açúcar"
+      ],
+      "correta": 2,
+      "explicacao": "Partindo de São Paulo, capturavam indígenas e buscavam metais preciosos, ampliando o território colonial."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Qual ordem religiosa, de padres como José de Anchieta e Manuel da Nóbrega, catequizou indígenas no Brasil?",
+      "opcoes": [
+        "Templários",
+        "Carmelitas",
+        "Beneditinos",
+        "Jesuítas"
+      ],
+      "correta": 3,
+      "explicacao": "Os jesuítas chegaram em 1549 com Tomé de Sousa e fundaram o colégio que deu origem a São Paulo."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Que rei francês, conhecido como Rei Sol, simbolizou o absolutismo?",
+      "opcoes": [
+        "Luís XIV",
+        "Luís XVI",
+        "Carlos Magno",
+        "Napoleão Bonaparte"
+      ],
+      "correta": 0,
+      "explicacao": "Ele reinou de 1643 a 1715 e fez do palácio de Versalhes o centro do poder na França."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Qual cientista formulou a lei da gravitação universal no século XVII?",
+      "opcoes": [
+        "Galileu Galilei",
+        "Charles Darwin",
+        "Albert Einstein",
+        "Isaac Newton"
+      ],
+      "correta": 3,
+      "explicacao": "Newton apresentou as leis do movimento e da gravitação nos Principia, publicados em 1687."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Qual dramaturgo inglês escreveu Romeu e Julieta e Hamlet?",
+      "opcoes": [
+        "Molière",
+        "Miguel de Cervantes",
+        "William Shakespeare",
+        "Luís de Camões"
+      ],
+      "correta": 2,
+      "explicacao": "Shakespeare viveu entre 1564 e 1616, durante os reinados de Elizabeth I e Jaime I."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Quem escreveu Os Lusíadas, epopeia sobre as navegações portuguesas?",
+      "opcoes": [
+        "Padre Antônio Vieira",
+        "Fernando Pessoa",
+        "Luís de Camões",
+        "Gil Vicente"
+      ],
+      "correta": 2,
+      "explicacao": "Publicado em 1572, o poema celebra a viagem de Vasco da Gama à Índia."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Qual povo europeu ocupou parte do Nordeste brasileiro entre 1630 e 1654?",
+      "opcoes": [
+        "Holandeses",
+        "Ingleses",
+        "Suecos",
+        "Italianos"
+      ],
+      "correta": 0,
+      "explicacao": "A Companhia das Índias Ocidentais dominou Pernambuco e áreas vizinhas, interessada no comércio do açúcar."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Qual era a principal mão de obra nos engenhos de açúcar do Brasil colonial?",
+      "opcoes": [
+        "Africanos escravizados",
+        "Colonos japoneses",
+        "Imigrantes italianos",
+        "Trabalhadores assalariados portugueses"
+      ],
+      "correta": 0,
+      "explicacao": "Milhões de africanos foram trazidos à força pelo tráfico atlântico para trabalhar nos engenhos e nas minas."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "De qual país o Brasil se tornou independente em 1822?",
+      "opcoes": [
+        "Inglaterra",
+        "Espanha",
+        "Portugal",
+        "França"
+      ],
+      "correta": 2,
+      "explicacao": "O rompimento com Portugal deu origem ao Império do Brasil, governado por D. Pedro I."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Qual lei aboliu a escravidão no Brasil em 1888?",
+      "opcoes": [
+        "Lei de Terras",
+        "Lei dos Sexagenários",
+        "Lei do Ventre Livre",
+        "Lei Áurea"
+      ],
+      "correta": 3,
+      "explicacao": "A princesa Isabel assinou a lei em 13 de maio, após décadas de resistência e mobilização abolicionista."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Qual era a capital do Brasil imediatamente antes de Brasília?",
+      "opcoes": [
+        "Rio de Janeiro",
+        "Belo Horizonte",
+        "Salvador",
+        "São Paulo"
+      ],
+      "correta": 0,
+      "explicacao": "O Rio de Janeiro foi a sede do governo até a inauguração de Brasília, em 21 de abril de 1960."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Quem foi o último imperador do Brasil?",
+      "opcoes": [
+        "D. João VI",
+        "D. Pedro I",
+        "D. Pedro II",
+        "D. Manuel I"
+      ],
+      "correta": 2,
+      "explicacao": "D. Pedro II perdeu o trono em 1889, com a Proclamação da República."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Em que ano o Brasil deixou de ser uma monarquia e se tornou uma república?",
+      "opcoes": [
+        "1930",
+        "1808",
+        "1889",
+        "1822"
+      ],
+      "correta": 2,
+      "explicacao": "Em 15 de novembro de 1889, um movimento militar derrubou o governo imperial."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Qual presidente brasileiro inaugurou Brasília em 1960?",
+      "opcoes": [
+        "Jânio Quadros",
+        "Getúlio Vargas",
+        "João Goulart",
+        "Juscelino Kubitschek"
+      ],
+      "correta": 3,
+      "explicacao": "A construção da nova capital no interior do país foi uma das principais obras do governo JK."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "O que os manifestantes da campanha Diretas Já reivindicavam?",
+      "opcoes": [
+        "Criação de uma nova capital",
+        "Fim do voto secreto",
+        "Retorno da monarquia",
+        "Voto direto para presidente"
+      ],
+      "correta": 3,
+      "explicacao": "Em 1983 e 1984, multidões foram às ruas para exigir o direito de escolher o presidente nas urnas."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Qual país europeu transferiu sua corte para o Brasil em 1808?",
+      "opcoes": [
+        "Espanha",
+        "França",
+        "Portugal",
+        "Itália"
+      ],
+      "correta": 2,
+      "explicacao": "A família real portuguesa deixou Lisboa diante do avanço das tropas de Napoleão."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Qual produto agrícola impulsionou a economia do Vale do Paraíba no século XIX?",
+      "opcoes": [
+        "Vinho",
+        "Mate",
+        "Café",
+        "Chá"
+      ],
+      "correta": 2,
+      "explicacao": "O cultivo do café se expandiu pelo vale, sustentado em grande parte pelo trabalho de pessoas escravizadas."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Em qual país uma multidão tomou a Bastilha em 14 de julho de 1789?",
+      "opcoes": [
+        "Inglaterra",
+        "França",
+        "Alemanha",
+        "Rússia"
+      ],
+      "correta": 1,
+      "explicacao": "A tomada da prisão em Paris tornou-se um dos símbolos da Revolução Francesa."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Quem foi coroado imperador dos franceses em 1804?",
+      "opcoes": [
+        "Maximilien Robespierre",
+        "Napoleão Bonaparte",
+        "Charles de Gaulle",
+        "Luís XVI"
+      ],
+      "correta": 1,
+      "explicacao": "Napoleão já governava como primeiro-cônsul quando recebeu a coroa imperial em Paris."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Quem foi o primeiro presidente dos Estados Unidos?",
+      "opcoes": [
+        "Thomas Jefferson",
+        "George Washington",
+        "Abraham Lincoln",
+        "Benjamin Franklin"
+      ],
+      "correta": 1,
+      "explicacao": "Washington comandou o exército das colônias na Guerra de Independência e assumiu a presidência em 1789."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Em qual país ocorreu a Revolução de Outubro de 1917, liderada pelos bolcheviques?",
+      "opcoes": [
+        "China",
+        "Cuba",
+        "Rússia",
+        "França"
+      ],
+      "correta": 2,
+      "explicacao": "Os bolcheviques, liderados por Lenin, derrubaram o Governo Provisório em Petrogrado."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Qual conflito mundial começou em 1914 e terminou em 1918?",
+      "opcoes": [
+        "Guerra dos Sete Anos",
+        "Segunda Guerra Mundial",
+        "Guerra Fria",
+        "Primeira Guerra Mundial"
+      ],
+      "correta": 3,
+      "explicacao": "O armistício de 11 de novembro de 1918 encerrou os combates na frente ocidental."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Qual país europeu foi governado por Adolf Hitler entre 1933 e 1945?",
+      "opcoes": [
+        "França",
+        "Alemanha",
+        "Itália",
+        "Espanha"
+      ],
+      "correta": 1,
+      "explicacao": "Hitler foi nomeado chanceler em 1933 e transformou a Alemanha em uma ditadura nazista."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "A invasão de qual país pela Alemanha marcou o início da Segunda Guerra Mundial na Europa?",
+      "opcoes": [
+        "Bélgica",
+        "Noruega",
+        "Grécia",
+        "Polônia"
+      ],
+      "correta": 3,
+      "explicacao": "A Alemanha invadiu a Polônia em 1º de setembro de 1939. Dois dias depois, França e Reino Unido declararam guerra."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Em que ano terminou a Segunda Guerra Mundial?",
+      "opcoes": [
+        "1945",
+        "1939",
+        "1918",
+        "1955"
+      ],
+      "correta": 0,
+      "explicacao": "A Alemanha se rendeu em maio de 1945. O Japão assinou a rendição em setembro do mesmo ano."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Em qual país ficam Hiroshima e Nagasaki, cidades atingidas por bombas atômicas em 1945?",
+      "opcoes": [
+        "Japão",
+        "Vietnã",
+        "China",
+        "Alemanha"
+      ],
+      "correta": 0,
+      "explicacao": "Os Estados Unidos lançaram as bombas sobre Hiroshima em 6 de agosto e sobre Nagasaki no dia 9."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Qual organização internacional foi criada em 1945 para promover a paz após a Segunda Guerra Mundial?",
+      "opcoes": [
+        "ONU",
+        "Mercosul",
+        "Otan",
+        "União Europeia"
+      ],
+      "correta": 0,
+      "explicacao": "A Organização das Nações Unidas surgiu com a entrada em vigor de sua Carta, em outubro de 1945."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Que duas potências protagonizaram a Guerra Fria?",
+      "opcoes": [
+        "Estados Unidos e União Soviética",
+        "França e Alemanha",
+        "Reino Unido e Itália",
+        "China e Japão"
+      ],
+      "correta": 0,
+      "explicacao": "Washington e Moscou disputaram influência política, militar e tecnológica em diversas regiões do mundo."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Qual cidade alemã foi dividida por um muro de 1961 a 1989?",
+      "opcoes": [
+        "Berlim",
+        "Frankfurt",
+        "Hamburgo",
+        "Munique"
+      ],
+      "correta": 0,
+      "explicacao": "O governo da Alemanha Oriental ergueu o muro para impedir a fuga de pessoas para Berlim Ocidental."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Quem foi o primeiro ser humano a pisar na Lua?",
+      "opcoes": [
+        "Michael Collins",
+        "Buzz Aldrin",
+        "Yuri Gagarin",
+        "Neil Armstrong"
+      ],
+      "correta": 3,
+      "explicacao": "Em julho de 1969, Armstrong desceu do módulo lunar da Apollo 11 pouco antes de Aldrin."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Em qual país Nelson Mandela combateu o apartheid?",
+      "opcoes": [
+        "Nigéria",
+        "Quênia",
+        "África do Sul",
+        "Egito"
+      ],
+      "correta": 2,
+      "explicacao": "Mandela lutou contra a segregação racial e foi eleito presidente da África do Sul em 1994."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Qual líder defendeu a resistência não violenta na luta pela independência da Índia?",
+      "opcoes": [
+        "Mao Tsé-Tung",
+        "Fidel Castro",
+        "Ho Chi Minh",
+        "Mahatma Gandhi"
+      ],
+      "correta": 3,
+      "explicacao": "Gandhi organizou boicotes e protestos contra o domínio britânico, como a Marcha do Sal."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Qual líder dos direitos civis fez o discurso conhecido como “Eu tenho um sonho” em 1963?",
+      "opcoes": [
+        "Nelson Mandela",
+        "Malcolm X",
+        "Martin Luther King Jr.",
+        "Barack Obama"
+      ],
+      "correta": 2,
+      "explicacao": "O discurso ocorreu em Washington, durante uma marcha por empregos e liberdade."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Em qual ilha do Caribe uma revolução levou Fidel Castro ao poder em 1959?",
+      "opcoes": [
+        "Barbados",
+        "Porto Rico",
+        "Jamaica",
+        "Cuba"
+      ],
+      "correta": 3,
+      "explicacao": "A guerrilha comandada por Fidel Castro e outros revolucionários derrubou a ditadura de Fulgencio Batista."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Como se chamava o transatlântico que afundou em sua viagem inaugural em 1912?",
+      "opcoes": [
+        "Titanic",
+        "Lusitania",
+        "Queen Mary",
+        "Britannic"
+      ],
+      "correta": 0,
+      "explicacao": "O Titanic atingiu um iceberg no Atlântico Norte durante a viagem de Southampton a Nova York."
+    },
+    {
+      "tema": "contemporaneidade",
       "pergunta": "Que invenção dos irmãos Lumière foi usada para projetar filmes em Paris em 1895?",
       "opcoes": [
         "Cinematógrafo",
@@ -549,208 +1091,47 @@
       ],
       "correta": 0,
       "explicacao": "O cinematógrafo permitia filmar e projetar imagens em movimento para uma plateia."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Qual plano econômico criou a moeda real no Brasil, em 1994?",
+      "opcoes": [
+        "Plano Collor",
+        "Plano Cruzado",
+        "Plano Real",
+        "Plano Verão"
+      ],
+      "correta": 2,
+      "explicacao": "O Plano Real controlou a hiperinflação que marcara a economia brasileira por anos."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Qual país se desintegrou em 1991, dando origem a 15 repúblicas independentes?",
+      "opcoes": [
+        "Áustria-Hungria",
+        "Iugoslávia",
+        "União Soviética",
+        "Tchecoslováquia"
+      ],
+      "correta": 2,
+      "explicacao": "Entre os novos países estavam Rússia, Ucrânia, Belarus, Cazaquistão e as repúblicas bálticas."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Que prédios de Nova York foram destruídos nos ataques terroristas de 11 de setembro de 2001?",
+      "opcoes": [
+        "Sede da ONU e Wall Street",
+        "Empire State e Chrysler Building",
+        "Torres Gêmeas do World Trade Center",
+        "Torres Petronas"
+      ],
+      "correta": 2,
+      "explicacao": "Os ataques da Al-Qaeda mataram cerca de 3 mil pessoas e levaram à invasão do Afeganistão."
     }
   ],
   "medio": [
     {
-      "pergunta": "Qual tratado de 1494 dividiu entre Portugal e Espanha as terras que reivindicavam além do Atlântico?",
-      "opcoes": [
-        "Tratado de Petrópolis",
-        "Tratado de Madri",
-        "Tratado de Utrecht",
-        "Tratado de Tordesilhas"
-      ],
-      "correta": 3,
-      "explicacao": "A linha divisória foi fixada a 370 léguas a oeste das ilhas de Cabo Verde, sem consultar os povos que habitavam essas terras."
-    },
-    {
-      "pergunta": "Quem escreveu ao rei de Portugal a carta que relatou a chegada da frota de Cabral ao Brasil?",
-      "opcoes": [
-        "Manuel da Nóbrega",
-        "José de Anchieta",
-        "Luís de Camões",
-        "Pero Vaz de Caminha"
-      ],
-      "correta": 3,
-      "explicacao": "O escrivão Caminha descreveu ao rei D. Manuel I a paisagem e os primeiros contatos com os indígenas."
-    },
-    {
-      "pergunta": "Qual capitania foi o centro do governo de Maurício de Nassau no Brasil holandês?",
-      "opcoes": [
-        "São Vicente",
-        "Bahia",
-        "Pernambuco",
-        "Maranhão"
-      ],
-      "correta": 2,
-      "explicacao": "Nassau governou os domínios holandeses no Nordeste a partir do Recife entre 1637 e 1644."
-    },
-    {
-      "pergunta": "Quanto do ouro extraído correspondia ao tributo colonial conhecido como quinto?",
-      "opcoes": [
-        "5%",
-        "25%",
-        "20%",
-        "10%"
-      ],
-      "correta": 2,
-      "explicacao": "Na forma original do imposto, uma de cada cinco partes do metal extraído pertencia à Coroa portuguesa."
-    },
-    {
-      "pergunta": "Como se chamava a atual cidade de Ouro Preto na época da Inconfidência Mineira?",
-      "opcoes": [
-        "Vila Rica",
-        "Vila do Príncipe",
-        "Mariana",
-        "São João del-Rei"
-      ],
-      "correta": 0,
-      "explicacao": "Em 1789, Vila Rica era a capital da capitania de Minas Gerais e concentrava órgãos da administração portuguesa."
-    },
-    {
-      "pergunta": "Como o príncipe regente D. João ampliou o comércio externo ao chegar à Bahia em 1808?",
-      "opcoes": [
-        "Proibição das manufaturas",
-        "Abertura dos portos às nações amigas",
-        "Extinção das tarifas de importação",
-        "Criação das casas de fundição"
-      ],
-      "correta": 1,
-      "explicacao": "A medida permitiu o comércio direto com nações amigas de Portugal, rompendo o monopólio comercial da metrópole."
-    },
-    {
-      "pergunta": "Qual poder a Constituição brasileira de 1824 reservou pessoalmente ao imperador para intervir nos demais?",
-      "opcoes": [
-        "Poder Moderador",
-        "Poder Constituinte",
-        "Poder Legislativo",
-        "Poder Judiciário"
-      ],
-      "correta": 0,
-      "explicacao": "O Poder Moderador permitia ao imperador, por exemplo, dissolver a Câmara e convocar novas eleições."
-    },
-    {
-      "pergunta": "Por que o Brasil foi governado por regentes após a abdicação de D. Pedro I?",
-      "opcoes": [
-        "O trono foi entregue a Portugal",
-        "Seu herdeiro tinha apenas cinco anos",
-        "O herdeiro estava exilado na França",
-        "A Constituição aboliu o Império"
-      ],
-      "correta": 1,
-      "explicacao": "O período regencial durou de 1831 a 1840, quando D. Pedro II foi declarado maior de idade aos 14 anos."
-    },
-    {
-      "pergunta": "Qual revolta do período regencial começou em 1835 na província de São Pedro do Rio Grande do Sul?",
-      "opcoes": [
-        "Cabanagem",
-        "Revolução Farroupilha",
-        "Balaiada",
-        "Sabinada"
-      ],
-      "correta": 1,
-      "explicacao": "Os farroupilhas proclamaram a República Rio-Grandense em 1836. A guerra se estendeu até 1845."
-    },
-    {
-      "pergunta": "Quais países formaram a Tríplice Aliança na guerra contra o Paraguai?",
-      "opcoes": [
-        "Brasil, Chile e Bolívia",
-        "Brasil, Argentina e Uruguai",
-        "Brasil, Argentina e Chile",
-        "Argentina, Uruguai e Peru"
-      ],
-      "correta": 1,
-      "explicacao": "O acordo firmado em 1865 reuniu os três governos na guerra contra o Paraguai de Solano López."
-    },
-    {
-      "pergunta": "O que a Lei Eusébio de Queirós, de 1850, buscou reprimir no Brasil?",
-      "opcoes": [
-        "O tráfico transatlântico de escravizados",
-        "A imigração de trabalhadores europeus",
-        "A compra de terras públicas",
-        "O trabalho nas lavouras de café"
-      ],
-      "correta": 0,
-      "explicacao": "A lei reforçou o combate à entrada de africanos escravizados. A escravidão e o comércio interno de cativos continuaram."
-    },
-    {
-      "pergunta": "Quem liderou a comunidade de Canudos, destruída pelo Exército em 1897?",
-      "opcoes": [
-        "Frei Caneca",
-        "Antônio Conselheiro",
-        "Lampião",
-        "Padre Cícero"
-      ],
-      "correta": 1,
-      "explicacao": "Os seguidores de Antônio Conselheiro chamavam o povoado, no sertão da Bahia, de Belo Monte."
-    },
-    {
-      "pergunta": "Contra qual doença era a vacinação obrigatória que provocou uma revolta no Rio em 1904?",
-      "opcoes": [
-        "Febre amarela",
-        "Varíola",
-        "Cólera",
-        "Tuberculose"
-      ],
-      "correta": 1,
-      "explicacao": "A obrigatoriedade da vacina contra a varíola acirrou a tensão com as reformas urbanas e sanitárias na capital."
-    },
-    {
-      "pergunta": "O que os marinheiros da Revolta da Chibata exigiram em 1910?",
-      "opcoes": [
-        "Direito de voto para oficiais",
-        "Retirada do Brasil da guerra",
-        "Criação da Marinha mercante",
-        "Fim dos castigos físicos"
-      ],
-      "correta": 3,
-      "explicacao": "Sob a liderança de João Cândido, marinheiros tomaram navios de guerra na baía de Guanabara para exigir o fim dos açoites."
-    },
-    {
-      "pergunta": "Em qual cidade ocorreu a Semana de Arte Moderna de 1922?",
-      "opcoes": [
-        "São Paulo",
-        "Rio de Janeiro",
-        "Recife",
-        "Belo Horizonte"
-      ],
-      "correta": 0,
-      "explicacao": "O Theatro Municipal de São Paulo recebeu exposições, conferências e apresentações de música e poesia."
-    },
-    {
-      "pergunta": "Que nome recebeu a ditadura instaurada por Getúlio Vargas em 1937?",
-      "opcoes": [
-        "Nova República",
-        "República Oligárquica",
-        "República da Espada",
-        "Estado Novo"
-      ],
-      "correta": 3,
-      "explicacao": "Vargas fechou o Congresso e impôs uma nova Constituição. O regime durou até 1945."
-    },
-    {
-      "pergunta": "Qual presidente foi deposto pelo golpe de 1964 no Brasil?",
-      "opcoes": [
-        "Jânio Quadros",
-        "Eurico Gaspar Dutra",
-        "João Goulart",
-        "Juscelino Kubitschek"
-      ],
-      "correta": 2,
-      "explicacao": "João Goulart, conhecido como Jango, deixou o país após o golpe que deu início à ditadura militar."
-    },
-    {
-      "pergunta": "Que apelido Ulysses Guimarães deu à Constituição brasileira promulgada em 1988?",
-      "opcoes": [
-        "Constituição Cidadã",
-        "Carta do Império",
-        "Constituição Polaca",
-        "Carta do Estado Novo"
-      ],
-      "correta": 0,
-      "explicacao": "A nova Constituição ampliou direitos sociais e garantias democráticas após a ditadura militar."
-    },
-    {
+      "tema": "antiguidade",
       "pergunta": "Quais rios delimitavam o núcleo da antiga Mesopotâmia, a “terra entre rios”?",
       "opcoes": [
         "Ganges e Indo",
@@ -762,6 +1143,7 @@
       "explicacao": "Os rios abasteciam canais de irrigação que sustentaram cidades antigas como Ur e Babilônia."
     },
     {
+      "tema": "antiguidade",
       "pergunta": "Qual cidade foi a grande rival de Roma nas Guerras Púnicas?",
       "opcoes": [
         "Alexandria",
@@ -773,6 +1155,7 @@
       "explicacao": "Roma e Cartago travaram três guerras entre 264 e 146 a.C. pelo domínio do Mediterrâneo ocidental."
     },
     {
+      "tema": "antiguidade",
       "pergunta": "Qual governante da Macedônia derrotou Dario III e conquistou o Império Persa?",
       "opcoes": [
         "Júlio César",
@@ -784,6 +1167,7 @@
       "explicacao": "A vitória de Alexandre em Gaugamela, em 331 a.C., abriu caminho para a conquista das capitais persas."
     },
     {
+      "tema": "antiguidade",
       "pergunta": "Qual cidade foi soterrada pela erupção do Vesúvio no ano 79 d.C.?",
       "opcoes": [
         "Atenas",
@@ -795,6 +1179,211 @@
       "explicacao": "As cinzas e outros materiais vulcânicos preservaram casas, inscrições e objetos do cotidiano de Pompeia."
     },
     {
+      "tema": "antiguidade",
+      "pergunta": "Que povo da Antiguidade difundiu um alfabeto pelo Mediterrâneo graças ao comércio marítimo?",
+      "opcoes": [
+        "Hititas",
+        "Fenícios",
+        "Celtas",
+        "Persas"
+      ],
+      "correta": 1,
+      "explicacao": "O alfabeto fenício inspirou o grego e, por meio dele, o latino."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Que código de leis babilônico ficou associado ao princípio \"olho por olho, dente por dente\"?",
+      "opcoes": [
+        "Leis de Manu",
+        "Código de Hamurábi",
+        "Código de Justiniano",
+        "Lei das Doze Tábuas"
+      ],
+      "correta": 1,
+      "explicacao": "Gravado em uma estela por volta de 1750 a.C., reunia cerca de 280 leis."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Que sistema de escrita os sumérios desenvolveram em tábuas de argila?",
+      "opcoes": [
+        "Linear B",
+        "Alfabeto latino",
+        "Cuneiforme",
+        "Hieroglífico"
+      ],
+      "correta": 2,
+      "explicacao": "Os sinais em forma de cunha eram marcados com um estilete de junco desde o fim do IV milênio a.C."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Qual faraó teve a tumba encontrada quase intacta por Howard Carter em 1922?",
+      "opcoes": [
+        "Tutancâmon",
+        "Ramsés II",
+        "Quéops",
+        "Akhenaton"
+      ],
+      "correta": 0,
+      "explicacao": "A tumba no Vale dos Reis guardava a famosa máscara funerária de ouro do jovem faraó."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Que guerras entre gregos e persas incluíram as batalhas de Maratona e Salamina?",
+      "opcoes": [
+        "Guerras Médicas",
+        "Guerras Púnicas",
+        "Guerra do Peloponeso",
+        "Guerra de Troia"
+      ],
+      "correta": 0,
+      "explicacao": "Entre 499 e 449 a.C., as cidades gregas resistiram às invasões do Império Persa."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Qual conflito opôs Atenas e Esparta entre 431 e 404 a.C.?",
+      "opcoes": [
+        "Guerras Púnicas",
+        "Guerras Médicas",
+        "Guerra do Peloponeso",
+        "Guerra de Troia"
+      ],
+      "correta": 2,
+      "explicacao": "A vitória espartana, obtida com apoio persa, encerrou a hegemonia ateniense."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Qual filósofo grego foi aluno de Platão e preceptor de Alexandre, o Grande?",
+      "opcoes": [
+        "Pitágoras",
+        "Heráclito",
+        "Sócrates",
+        "Aristóteles"
+      ],
+      "correta": 3,
+      "explicacao": "Aristóteles fundou o Liceu, em Atenas, e escreveu sobre lógica, política, biologia e ética."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Que general cartaginês atravessou os Alpes com elefantes para atacar Roma?",
+      "opcoes": [
+        "Vercingetórix",
+        "Cipião",
+        "Espártaco",
+        "Aníbal"
+      ],
+      "correta": 3,
+      "explicacao": "Na Segunda Guerra Púnica, Aníbal venceu os romanos em Canas (216 a.C.), mas foi derrotado em Zama."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Que gladiador liderou uma grande revolta de escravizados contra Roma entre 73 e 71 a.C.?",
+      "opcoes": [
+        "Átila",
+        "Vercingetórix",
+        "Espártaco",
+        "Aníbal"
+      ],
+      "correta": 2,
+      "explicacao": "Seu exército chegou a reunir dezenas de milhares de pessoas antes de ser derrotado por Crasso."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Que imperador romano garantiu a liberdade de culto aos cristãos pelo Édito de Milão, em 313?",
+      "opcoes": [
+        "Teodósio",
+        "Diocleciano",
+        "Nero",
+        "Constantino"
+      ],
+      "correta": 3,
+      "explicacao": "Teodósio, mais tarde, tornaria o cristianismo a religião oficial do Império, em 380."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Que povo, liderado por Átila, invadiu a Gália e a Itália no século V?",
+      "opcoes": [
+        "Vândalos",
+        "Francos",
+        "Vikings",
+        "Hunos"
+      ],
+      "correta": 3,
+      "explicacao": "Vindos das estepes da Ásia, os hunos se dispersaram após a morte de Átila, em 453."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Qual cidade egípcia fundada por Alexandre, o Grande, abrigou uma célebre biblioteca?",
+      "opcoes": [
+        "Mênfis",
+        "Alexandria",
+        "Tebas",
+        "Cairo"
+      ],
+      "correta": 1,
+      "explicacao": "Sob a dinastia ptolomaica, sua biblioteca tornou-se o maior centro de saber do mundo helenístico."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Qual rainha do Egito se aliou a Júlio César e, depois, a Marco Antônio?",
+      "opcoes": [
+        "Cleópatra VII",
+        "Nefertiti",
+        "Rainha de Sabá",
+        "Hatshepsut"
+      ],
+      "correta": 0,
+      "explicacao": "Derrotada por Otaviano, ela morreu em 30 a.C., e o Egito tornou-se uma província romana."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Que pensador chinês defendeu o respeito à hierarquia, aos ancestrais e à harmonia social?",
+      "opcoes": [
+        "Sun Tzu",
+        "Confúcio",
+        "Buda",
+        "Lao-Tsé"
+      ],
+      "correta": 1,
+      "explicacao": "Seus ensinamentos, reunidos nos Analectos, influenciaram a política e a educação chinesas por séculos."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Qual governante unificou a China em 221 a.C. e foi sepultado com o Exército de Terracota?",
+      "opcoes": [
+        "Kublai Khan",
+        "Liu Bang",
+        "Qin Shi Huang",
+        "Puyi"
+      ],
+      "correta": 2,
+      "explicacao": "O primeiro imperador padronizou a escrita, as moedas e os pesos e ligou trechos de muralhas no norte."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Que religião foi fundada na Índia por Sidarta Gautama, por volta do século V a.C.?",
+      "opcoes": [
+        "Budismo",
+        "Hinduísmo",
+        "Xintoísmo",
+        "Zoroastrismo"
+      ],
+      "correta": 0,
+      "explicacao": "Sidarta, chamado de Buda (\"o Desperto\"), pregava um caminho para a libertação do sofrimento."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Quantos cônsules eram eleitos a cada ano na República Romana?",
+      "opcoes": [
+        "Três",
+        "Dois",
+        "Dez",
+        "Um"
+      ],
+      "correta": 1,
+      "explicacao": "Os dois cônsules dividiam o comando por um ano, o que dificultava a concentração de poder."
+    },
+    {
+      "tema": "medieval",
       "pergunta": "Qual era a capital do Império Bizantino quando os otomanos a conquistaram em 1453?",
       "opcoes": [
         "Antioquia",
@@ -806,6 +1395,7 @@
       "explicacao": "O sultão Mehmed II conquistou Constantinopla, hoje Istambul, após um cerco de quase dois meses."
     },
     {
+      "tema": "medieval",
       "pergunta": "Para qual cidade Maomé e seus seguidores migraram na Hégira, em 622?",
       "opcoes": [
         "Damasco",
@@ -817,6 +1407,7 @@
       "explicacao": "A migração de Meca para Medina marca o início da contagem dos anos do calendário islâmico."
     },
     {
+      "tema": "medieval",
       "pergunta": "Qual rei dos francos foi coroado imperador pelo papa Leão III no Natal do ano 800?",
       "opcoes": [
         "Carlos Magno",
@@ -828,6 +1419,7 @@
       "explicacao": "A coroação em Roma reforçou a aliança entre o papado e o soberano do Império Carolíngio."
     },
     {
+      "tema": "medieval",
       "pergunta": "Que documento os barões ingleses obrigaram o rei João a aceitar em 1215?",
       "opcoes": [
         "Petição de Direitos",
@@ -839,6 +1431,7 @@
       "explicacao": "A Magna Carta impôs limites ao poder do rei, inclusive na cobrança de certos tributos."
     },
     {
+      "tema": "medieval",
       "pergunta": "Em qual guerra Joana d’Arc ajudou a romper o cerco de Orléans em 1429?",
       "opcoes": [
         "Guerra dos Sete Anos",
@@ -850,39 +1443,7 @@
       "explicacao": "Joana lutou pelo lado francês contra os ingleses e acompanhou a coroação de Carlos VII em Reims."
     },
     {
-      "pergunta": "Quem aperfeiçoou a impressão com tipos móveis de metal na Europa do século XV?",
-      "opcoes": [
-        "Nicolau Copérnico",
-        "René Descartes",
-        "Galileu Galilei",
-        "Johannes Gutenberg"
-      ],
-      "correta": 3,
-      "explicacao": "Em Mainz, Gutenberg combinou tipos metálicos, tinta e prensa. A impressão com tipos móveis já existia na Ásia."
-    },
-    {
-      "pergunta": "Qual navegador português chegou a Calicute, na Índia, em 1498, após contornar a África?",
-      "opcoes": [
-        "Fernão de Magalhães",
-        "Diogo Cão",
-        "Bartolomeu Dias",
-        "Vasco da Gama"
-      ],
-      "correta": 3,
-      "explicacao": "A expedição abriu uma rota marítima direta entre Portugal e a Índia pelo cabo da Boa Esperança."
-    },
-    {
-      "pergunta": "Quem criticou a venda de indulgências nas 95 teses de 1517?",
-      "opcoes": [
-        "Henrique VIII",
-        "João Calvino",
-        "Martinho Lutero",
-        "Inácio de Loyola"
-      ],
-      "correta": 2,
-      "explicacao": "O debate iniciado pelo monge alemão contribuiu para a ruptura religiosa conhecida como Reforma Protestante."
-    },
-    {
+      "tema": "medieval",
       "pergunta": "Qual era a capital dos mexicas, também conhecidos como astecas?",
       "opcoes": [
         "Chichén Itzá",
@@ -894,6 +1455,283 @@
       "explicacao": "A cidade foi construída em ilhas no lago Texcoco, no local onde hoje se encontra a Cidade do México."
     },
     {
+      "tema": "medieval",
+      "pergunta": "Quem foi o primeiro rei de Portugal?",
+      "opcoes": [
+        "D. João I",
+        "D. Dinis",
+        "D. Manuel I",
+        "D. Afonso Henriques"
+      ],
+      "correta": 3,
+      "explicacao": "Ele se proclamou rei após a batalha de Ourique (1139), e Leão reconheceu o reino em 1143."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Que cidade italiana, governada por doges, dominou o comércio com o Oriente na Idade Média?",
+      "opcoes": [
+        "Roma",
+        "Milão",
+        "Florença",
+        "Veneza"
+      ],
+      "correta": 3,
+      "explicacao": "A frota veneziana controlava rotas de especiarias e seda pelo Mediterrâneo oriental."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Que imperador bizantino mandou compilar o direito romano no Corpus Juris Civilis?",
+      "opcoes": [
+        "Heráclio",
+        "Constantino",
+        "Justiniano",
+        "Basílio II"
+      ],
+      "correta": 2,
+      "explicacao": "No século VI, Justiniano também reconquistou parte do Ocidente e reconstruiu a basílica de Santa Sofia."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Em qual batalha de 1066 Guilherme, o Conquistador, derrotou os anglo-saxões?",
+      "opcoes": [
+        "Agincourt",
+        "Crécy",
+        "Hastings",
+        "Bannockburn"
+      ],
+      "correta": 2,
+      "explicacao": "A vitória normanda transformou a nobreza, a língua e a administração da Inglaterra."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Qual batalha de 732 deteve o avanço muçulmano no reino dos francos?",
+      "opcoes": [
+        "Covadonga",
+        "Hastings",
+        "Poitiers",
+        "Lepanto"
+      ],
+      "correta": 2,
+      "explicacao": "Carlos Martel, avô de Carlos Magno, comandou as tropas francas."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Como se chamava o tribunal da Igreja criado para combater as heresias?",
+      "opcoes": [
+        "Companhia de Jesus",
+        "Inquisição",
+        "Sínodo de Whitby",
+        "Concílio de Trento"
+      ],
+      "correta": 1,
+      "explicacao": "Instituídos no século XIII, os tribunais inquisitoriais ganharam força mais tarde na Península Ibérica."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Que ordem militar, criada para proteger peregrinos em Jerusalém, foi dissolvida pelo papa em 1312?",
+      "opcoes": [
+        "Jesuítas",
+        "Hospitalários",
+        "Templários",
+        "Cavaleiros Teutônicos"
+      ],
+      "correta": 2,
+      "explicacao": "Pressionado pelo rei Filipe IV da França, o papa Clemente V suprimiu a ordem."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Que império africano tinha Tombuctu como grande centro comercial e de ensino no século XIV?",
+      "opcoes": [
+        "Reino de Axum",
+        "Monomotapa",
+        "Reino do Congo",
+        "Império do Mali"
+      ],
+      "correta": 3,
+      "explicacao": "Ligada às rotas de caravanas do Saara, a cidade ganhou mesquitas e escolas corânicas famosas."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Que ruptura de 1054 separou as Igrejas Católica Romana e Ortodoxa?",
+      "opcoes": [
+        "Contrarreforma",
+        "Grande Cisma do Ocidente",
+        "Cisma do Oriente",
+        "Reforma Protestante"
+      ],
+      "correta": 2,
+      "explicacao": "Divergências sobre a autoridade do papa e a liturgia levaram a excomunhões mútuas entre Roma e o patriarca bizantino."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Qual dinastia de origem mongol governou a China a partir de 1271?",
+      "opcoes": [
+        "Yuan",
+        "Tang",
+        "Han",
+        "Qing"
+      ],
+      "correta": 0,
+      "explicacao": "Foi fundada por Kublai Khan, neto de Gengis Khan, e governou até 1368."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Como se chama o longo processo de retomada cristã da Península Ibérica aos muçulmanos?",
+      "opcoes": [
+        "Restauração",
+        "Contrarreforma",
+        "Reconquista",
+        "Cruzada Albigense"
+      ],
+      "correta": 2,
+      "explicacao": "Iniciada no século VIII, terminou com a conquista de Granada pelos Reis Católicos em 1492."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Que associações reuniam os artesãos de um mesmo ofício nas cidades medievais?",
+      "opcoes": [
+        "Feudos",
+        "Guildas",
+        "Sindicatos",
+        "Concílios"
+      ],
+      "correta": 1,
+      "explicacao": "As guildas regulavam preços, qualidade e a formação de aprendizes, oficiais e mestres."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Qual universidade, fundada em 1088, é considerada a mais antiga do Ocidente em funcionamento?",
+      "opcoes": [
+        "Oxford",
+        "Coimbra",
+        "Bolonha",
+        "Salamanca"
+      ],
+      "correta": 2,
+      "explicacao": "As universidades medievais nasceram como corporações de mestres e estudantes."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Que sistema agrícola medieval dividia as terras em três campos para evitar o esgotamento do solo?",
+      "opcoes": [
+        "Plantation",
+        "Terraceamento",
+        "Rotação trienal",
+        "Coivara"
+      ],
+      "correta": 2,
+      "explicacao": "Um campo recebia cereais de inverno, outro, de primavera, e o terceiro ficava em descanso (pousio)."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Que líder muçulmano retomou Jerusalém dos cruzados em 1187?",
+      "opcoes": [
+        "Solimão, o Magnífico",
+        "Harun al-Rashid",
+        "Maomé II",
+        "Saladino"
+      ],
+      "correta": 3,
+      "explicacao": "Após vencer em Hattin, Saladino tomou Jerusalém, o que motivou a Terceira Cruzada."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Qual tratado de 1494 dividiu entre Portugal e Espanha as terras que reivindicavam além do Atlântico?",
+      "opcoes": [
+        "Tratado de Petrópolis",
+        "Tratado de Madri",
+        "Tratado de Utrecht",
+        "Tratado de Tordesilhas"
+      ],
+      "correta": 3,
+      "explicacao": "A linha divisória foi fixada a 370 léguas a oeste das ilhas de Cabo Verde, sem consultar os povos que habitavam essas terras."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Quem escreveu ao rei de Portugal a carta que relatou a chegada da frota de Cabral ao Brasil?",
+      "opcoes": [
+        "Manuel da Nóbrega",
+        "José de Anchieta",
+        "Luís de Camões",
+        "Pero Vaz de Caminha"
+      ],
+      "correta": 3,
+      "explicacao": "O escrivão Caminha descreveu ao rei D. Manuel I a paisagem e os primeiros contatos com os indígenas."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Qual capitania foi o centro do governo de Maurício de Nassau no Brasil holandês?",
+      "opcoes": [
+        "São Vicente",
+        "Bahia",
+        "Pernambuco",
+        "Maranhão"
+      ],
+      "correta": 2,
+      "explicacao": "Nassau governou os domínios holandeses no Nordeste a partir do Recife entre 1637 e 1644."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Quanto do ouro extraído correspondia ao tributo colonial conhecido como quinto?",
+      "opcoes": [
+        "5%",
+        "25%",
+        "20%",
+        "10%"
+      ],
+      "correta": 2,
+      "explicacao": "Na forma original do imposto, uma de cada cinco partes do metal extraído pertencia à Coroa portuguesa."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Como se chamava a atual cidade de Ouro Preto na época da Inconfidência Mineira?",
+      "opcoes": [
+        "Vila Rica",
+        "Vila do Príncipe",
+        "Mariana",
+        "São João del-Rei"
+      ],
+      "correta": 0,
+      "explicacao": "Em 1789, Vila Rica era a capital da capitania de Minas Gerais e concentrava órgãos da administração portuguesa."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Quem aperfeiçoou a impressão com tipos móveis de metal na Europa do século XV?",
+      "opcoes": [
+        "Nicolau Copérnico",
+        "René Descartes",
+        "Galileu Galilei",
+        "Johannes Gutenberg"
+      ],
+      "correta": 3,
+      "explicacao": "Em Mainz, Gutenberg combinou tipos metálicos, tinta e prensa. A impressão com tipos móveis já existia na Ásia."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Qual navegador português chegou a Calicute, na Índia, em 1498, após contornar a África?",
+      "opcoes": [
+        "Fernão de Magalhães",
+        "Diogo Cão",
+        "Bartolomeu Dias",
+        "Vasco da Gama"
+      ],
+      "correta": 3,
+      "explicacao": "A expedição abriu uma rota marítima direta entre Portugal e a Índia pelo cabo da Boa Esperança."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Quem criticou a venda de indulgências nas 95 teses de 1517?",
+      "opcoes": [
+        "Henrique VIII",
+        "João Calvino",
+        "Martinho Lutero",
+        "Inácio de Loyola"
+      ],
+      "correta": 2,
+      "explicacao": "O debate iniciado pelo monge alemão contribuiu para a ruptura religiosa conhecida como Reforma Protestante."
+    },
+    {
+      "tema": "modernidade",
       "pergunta": "Que rei inglês rompeu com a autoridade do papa e se tornou chefe da Igreja da Inglaterra no século XVI?",
       "opcoes": [
         "Henrique VIII",
@@ -905,6 +1743,7 @@
       "explicacao": "O Ato de Supremacia de 1534 reconheceu a autoridade de Henrique VIII sobre a Igreja da Inglaterra."
     },
     {
+      "tema": "modernidade",
       "pergunta": "Qual astrônomo publicou em 1543 um modelo em que a Terra gira em torno do Sol?",
       "opcoes": [
         "Johannes Kepler",
@@ -916,6 +1755,7 @@
       "explicacao": "Copérnico apresentou o modelo heliocêntrico em sua obra sobre as revoluções dos corpos celestes."
     },
     {
+      "tema": "modernidade",
       "pergunta": "Que pensador iluminista defendeu a divisão dos poderes em O Espírito das Leis?",
       "opcoes": [
         "Voltaire",
@@ -927,6 +1767,7 @@
       "explicacao": "Montesquieu argumentou que a concentração das funções de legislar, executar e julgar ameaçava a liberdade."
     },
     {
+      "tema": "modernidade",
       "pergunta": "Que acontecimento ficou conhecido como Festa do Chá de Boston, em 1773?",
       "opcoes": [
         "A coroação de um rei britânico",
@@ -938,6 +1779,271 @@
       "explicacao": "Em protesto contra a política comercial britânica, colonos lançaram ao mar centenas de caixas de chá."
     },
     {
+      "tema": "modernidade",
+      "pergunta": "Qual navegador português contornou o cabo da Boa Esperança em 1488?",
+      "opcoes": [
+        "Bartolomeu Dias",
+        "Gil Eanes",
+        "Vasco da Gama",
+        "Pedro Álvares Cabral"
+      ],
+      "correta": 0,
+      "explicacao": "A passagem pelo extremo sul da África abriu a rota marítima para o oceano Índico."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Que concílio, iniciado em 1545, organizou a Contrarreforma católica?",
+      "opcoes": [
+        "Concílio Vaticano II",
+        "Concílio de Niceia",
+        "Concílio de Trento",
+        "Concílio de Latrão"
+      ],
+      "correta": 2,
+      "explicacao": "Trento reafirmou dogmas, criou seminários e reforçou a disciplina do clero."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Que reformador protestante estabeleceu em Genebra uma doutrina baseada na predestinação?",
+      "opcoes": [
+        "Henrique VIII",
+        "João Calvino",
+        "Martinho Lutero",
+        "Ulrico Zuínglio"
+      ],
+      "correta": 1,
+      "explicacao": "O calvinismo se espalhou pela França, pelos Países Baixos e pela Escócia, onde originou os presbiterianos."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Como se chama o período de 1580 a 1640 em que Portugal e Espanha tiveram o mesmo rei?",
+      "opcoes": [
+        "União Ibérica",
+        "Restauração",
+        "Pacto Colonial",
+        "Reconquista"
+      ],
+      "correta": 0,
+      "explicacao": "Após uma crise sucessória em Portugal, Filipe II da Espanha assumiu também o trono português."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Que revolução de 1688 consolidou a monarquia parlamentar na Inglaterra?",
+      "opcoes": [
+        "Revolução Puritana",
+        "Revolução Gloriosa",
+        "Revolução Industrial",
+        "Guerra das Rosas"
+      ],
+      "correta": 1,
+      "explicacao": "Guilherme de Orange e Maria II aceitaram a Declaração de Direitos (Bill of Rights) em 1689."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Qual filósofo inglês defendeu os direitos naturais à vida, à liberdade e à propriedade?",
+      "opcoes": [
+        "Thomas Hobbes",
+        "John Locke",
+        "Jean-Jacques Rousseau",
+        "Voltaire"
+      ],
+      "correta": 1,
+      "explicacao": "Seus Dois Tratados sobre o Governo, de 1689, influenciaram as revoluções liberais."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Qual guerra, travada de 1756 a 1763, envolveu potências europeias e suas colônias?",
+      "opcoes": [
+        "Guerra dos Trinta Anos",
+        "Guerra dos Sete Anos",
+        "Guerra dos Cem Anos",
+        "Guerra de Sucessão Espanhola"
+      ],
+      "correta": 1,
+      "explicacao": "A vitória britânica garantiu ao Reino Unido o Canadá e ampliou sua presença na Índia."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Que cientista italiano foi julgado pela Inquisição em 1633 por defender o heliocentrismo?",
+      "opcoes": [
+        "Galileu Galilei",
+        "Johannes Kepler",
+        "Giordano Bruno",
+        "Leonardo da Vinci"
+      ],
+      "correta": 0,
+      "explicacao": "Galileu foi obrigado a renegar suas ideias e passou os últimos anos em prisão domiciliar."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Qual ministro português expulsou os jesuítas de Portugal e do Brasil em 1759?",
+      "opcoes": [
+        "Tomé de Sousa",
+        "Marquês de Pombal",
+        "D. Sebastião",
+        "D. João VI"
+      ],
+      "correta": 1,
+      "explicacao": "Ministro de D. José I, Pombal centralizou a administração colonial e reformou o ensino."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Como o príncipe regente D. João ampliou o comércio externo ao chegar à Bahia em 1808?",
+      "opcoes": [
+        "Proibição das manufaturas",
+        "Abertura dos portos às nações amigas",
+        "Extinção das tarifas de importação",
+        "Criação das casas de fundição"
+      ],
+      "correta": 1,
+      "explicacao": "A medida permitiu o comércio direto com nações amigas de Portugal, rompendo o monopólio comercial da metrópole."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Qual poder a Constituição brasileira de 1824 reservou pessoalmente ao imperador para intervir nos demais?",
+      "opcoes": [
+        "Poder Moderador",
+        "Poder Constituinte",
+        "Poder Legislativo",
+        "Poder Judiciário"
+      ],
+      "correta": 0,
+      "explicacao": "O Poder Moderador permitia ao imperador, por exemplo, dissolver a Câmara e convocar novas eleições."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Por que o Brasil foi governado por regentes após a abdicação de D. Pedro I?",
+      "opcoes": [
+        "O trono foi entregue a Portugal",
+        "Seu herdeiro tinha apenas cinco anos",
+        "O herdeiro estava exilado na França",
+        "A Constituição aboliu o Império"
+      ],
+      "correta": 1,
+      "explicacao": "O período regencial durou de 1831 a 1840, quando D. Pedro II foi declarado maior de idade aos 14 anos."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Qual revolta do período regencial começou em 1835 na província de São Pedro do Rio Grande do Sul?",
+      "opcoes": [
+        "Cabanagem",
+        "Revolução Farroupilha",
+        "Balaiada",
+        "Sabinada"
+      ],
+      "correta": 1,
+      "explicacao": "Os farroupilhas proclamaram a República Rio-Grandense em 1836. A guerra se estendeu até 1845."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Quais países formaram a Tríplice Aliança na guerra contra o Paraguai?",
+      "opcoes": [
+        "Brasil, Chile e Bolívia",
+        "Brasil, Argentina e Uruguai",
+        "Brasil, Argentina e Chile",
+        "Argentina, Uruguai e Peru"
+      ],
+      "correta": 1,
+      "explicacao": "O acordo firmado em 1865 reuniu os três governos na guerra contra o Paraguai de Solano López."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "O que a Lei Eusébio de Queirós, de 1850, buscou reprimir no Brasil?",
+      "opcoes": [
+        "O tráfico transatlântico de escravizados",
+        "A imigração de trabalhadores europeus",
+        "A compra de terras públicas",
+        "O trabalho nas lavouras de café"
+      ],
+      "correta": 0,
+      "explicacao": "A lei reforçou o combate à entrada de africanos escravizados. A escravidão e o comércio interno de cativos continuaram."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Quem liderou a comunidade de Canudos, destruída pelo Exército em 1897?",
+      "opcoes": [
+        "Frei Caneca",
+        "Antônio Conselheiro",
+        "Lampião",
+        "Padre Cícero"
+      ],
+      "correta": 1,
+      "explicacao": "Os seguidores de Antônio Conselheiro chamavam o povoado, no sertão da Bahia, de Belo Monte."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Contra qual doença era a vacinação obrigatória que provocou uma revolta no Rio em 1904?",
+      "opcoes": [
+        "Febre amarela",
+        "Varíola",
+        "Cólera",
+        "Tuberculose"
+      ],
+      "correta": 1,
+      "explicacao": "A obrigatoriedade da vacina contra a varíola acirrou a tensão com as reformas urbanas e sanitárias na capital."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "O que os marinheiros da Revolta da Chibata exigiram em 1910?",
+      "opcoes": [
+        "Direito de voto para oficiais",
+        "Retirada do Brasil da guerra",
+        "Criação da Marinha mercante",
+        "Fim dos castigos físicos"
+      ],
+      "correta": 3,
+      "explicacao": "Sob a liderança de João Cândido, marinheiros tomaram navios de guerra na baía de Guanabara para exigir o fim dos açoites."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Em qual cidade ocorreu a Semana de Arte Moderna de 1922?",
+      "opcoes": [
+        "São Paulo",
+        "Rio de Janeiro",
+        "Recife",
+        "Belo Horizonte"
+      ],
+      "correta": 0,
+      "explicacao": "O Theatro Municipal de São Paulo recebeu exposições, conferências e apresentações de música e poesia."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Que nome recebeu a ditadura instaurada por Getúlio Vargas em 1937?",
+      "opcoes": [
+        "Nova República",
+        "República Oligárquica",
+        "República da Espada",
+        "Estado Novo"
+      ],
+      "correta": 3,
+      "explicacao": "Vargas fechou o Congresso e impôs uma nova Constituição. O regime durou até 1945."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Qual presidente foi deposto pelo golpe de 1964 no Brasil?",
+      "opcoes": [
+        "Jânio Quadros",
+        "Eurico Gaspar Dutra",
+        "João Goulart",
+        "Juscelino Kubitschek"
+      ],
+      "correta": 2,
+      "explicacao": "João Goulart, conhecido como Jango, deixou o país após o golpe que deu início à ditadura militar."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Que apelido Ulysses Guimarães deu à Constituição brasileira promulgada em 1988?",
+      "opcoes": [
+        "Constituição Cidadã",
+        "Carta do Império",
+        "Constituição Polaca",
+        "Carta do Estado Novo"
+      ],
+      "correta": 0,
+      "explicacao": "A nova Constituição ampliou direitos sociais e garantias democráticas após a ditadura militar."
+    },
+    {
+      "tema": "contemporaneidade",
       "pergunta": "Que país declarou sua independência em 1804 após uma revolução de pessoas escravizadas no Caribe?",
       "opcoes": [
         "Cuba",
@@ -949,6 +2055,7 @@
       "explicacao": "Jean-Jacques Dessalines proclamou a independência da antiga colônia francesa de São Domingos."
     },
     {
+      "tema": "contemporaneidade",
       "pergunta": "Em qual batalha Napoleão sofreu sua derrota definitiva em 1815?",
       "opcoes": [
         "Trafalgar",
@@ -960,6 +2067,7 @@
       "explicacao": "Após a derrota diante das forças de Wellington e Blücher, Napoleão foi exilado na ilha de Santa Helena."
     },
     {
+      "tema": "contemporaneidade",
       "pergunta": "Qual líder participou das independências dos atuais Venezuela, Colômbia e Equador?",
       "opcoes": [
         "Miguel Hidalgo",
@@ -971,6 +2079,7 @@
       "explicacao": "Bolívar liderou campanhas contra o domínio espanhol e presidiu a república conhecida como Grã-Colômbia."
     },
     {
+      "tema": "contemporaneidade",
       "pergunta": "Que conflito opôs os estados da União aos da Confederação nos Estados Unidos?",
       "opcoes": [
         "Guerra Hispano-Americana",
@@ -982,6 +2091,7 @@
       "explicacao": "De 1861 a 1865, a União enfrentou os estados que se separaram para preservar a escravidão."
     },
     {
+      "tema": "contemporaneidade",
       "pergunta": "Qual reino liderou a unificação alemã sob a direção de Otto von Bismarck?",
       "opcoes": [
         "Saxônia",
@@ -993,6 +2103,7 @@
       "explicacao": "Em 1871, o rei prussiano Guilherme I foi proclamado imperador alemão em Versalhes."
     },
     {
+      "tema": "contemporaneidade",
       "pergunta": "Que país viveu a Restauração Meiji a partir de 1868?",
       "opcoes": [
         "Coreia",
@@ -1004,6 +2115,7 @@
       "explicacao": "Com o fim do xogunato, o novo governo japonês centralizou o poder e impulsionou a industrialização."
     },
     {
+      "tema": "contemporaneidade",
       "pergunta": "O assassinato de qual figura em Sarajevo desencadeou a crise de julho de 1914?",
       "opcoes": [
         "Francisco Ferdinando",
@@ -1015,6 +2127,7 @@
       "explicacao": "O arquiduque era herdeiro do trono austro-húngaro. Seu assassinato desencadeou a crise que levou à Primeira Guerra Mundial."
     },
     {
+      "tema": "contemporaneidade",
       "pergunta": "Qual tratado de 1919 estabeleceu as condições de paz entre a Alemanha e os Aliados?",
       "opcoes": [
         "Tratado de Neuilly",
@@ -1026,6 +2139,7 @@
       "explicacao": "O acordo impôs à Alemanha perdas territoriais, limitações militares e o pagamento de reparações."
     },
     {
+      "tema": "contemporaneidade",
       "pergunta": "Que presidente lançou o New Deal para enfrentar a Grande Depressão nos Estados Unidos?",
       "opcoes": [
         "Harry Truman",
@@ -1037,6 +2151,7 @@
       "explicacao": "A partir de 1933, o governo criou programas de emprego, obras públicas e regulação dos bancos."
     },
     {
+      "tema": "contemporaneidade",
       "pergunta": "Em qual região francesa os Aliados desembarcaram no Dia D, em junho de 1944?",
       "opcoes": [
         "Normandia",
@@ -1048,6 +2163,7 @@
       "explicacao": "O desembarque em cinco praias da Normandia abriu uma nova frente de combate contra a Alemanha na Europa Ocidental."
     },
     {
+      "tema": "contemporaneidade",
       "pergunta": "Qual país lançou o Sputnik 1, primeiro satélite artificial da Terra, em 1957?",
       "opcoes": [
         "China",
@@ -1059,6 +2175,7 @@
       "explicacao": "O satélite soviético transmitiu sinais de rádio que podiam ser captados em terra e impulsionou a corrida espacial."
     },
     {
+      "tema": "contemporaneidade",
       "pergunta": "Qual era o objetivo central do Plano Marshall, anunciado em 1947?",
       "opcoes": [
         "Organizar o bloqueio de Berlim",
@@ -1070,6 +2187,7 @@
       "explicacao": "Os Estados Unidos forneceram recursos para recuperar as economias europeias atingidas pela guerra."
     },
     {
+      "tema": "contemporaneidade",
       "pergunta": "Qual líder proclamou a República Popular da China em 1949?",
       "opcoes": [
         "Mao Tsé-Tung",
@@ -1081,6 +2199,7 @@
       "explicacao": "A proclamação em Pequim ocorreu após a vitória comunista sobre os nacionalistas na guerra civil."
     },
     {
+      "tema": "contemporaneidade",
       "pergunta": "Qual país africano conquistou a independência da França em 1962 após oito anos de guerra?",
       "opcoes": [
         "Marrocos",
@@ -1092,6 +2211,7 @@
       "explicacao": "Os Acordos de Évian abriram caminho para o cessar-fogo e para a consulta popular sobre a independência argelina."
     },
     {
+      "tema": "contemporaneidade",
       "pergunta": "Que revolução derrubou a ditadura portuguesa em 25 de abril de 1974?",
       "opcoes": [
         "Revolução dos Cravos",
@@ -1101,197 +2221,35 @@
       ],
       "correta": 0,
       "explicacao": "O movimento militar recebeu apoio popular. Os cravos colocados nos fuzis se tornaram o símbolo da revolução."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Qual presidente brasileiro renunciou em 1992 durante seu processo de impeachment?",
+      "opcoes": [
+        "Fernando Collor",
+        "Itamar Franco",
+        "Fernando Henrique Cardoso",
+        "José Sarney"
+      ],
+      "correta": 0,
+      "explicacao": "Mesmo após a renúncia, o Senado concluiu o julgamento e suspendeu seus direitos políticos por oito anos."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Qual líder soviético lançou as reformas conhecidas como perestroika e glasnost?",
+      "opcoes": [
+        "Leonid Brejnev",
+        "Boris Iéltsin",
+        "Josef Stálin",
+        "Mikhail Gorbachev"
+      ],
+      "correta": 3,
+      "explicacao": "As reformas dos anos 1980 buscavam modernizar a economia e abrir a política, mas aceleraram o fim da URSS."
     }
   ],
   "dificil": [
     {
-      "pergunta": "Como se chamava o projeto colonial francês que deu origem a São Luís, no Maranhão, em 1612?",
-      "opcoes": [
-        "França Equinocial",
-        "Nova França",
-        "França Antártica",
-        "França Austral"
-      ],
-      "correta": 0,
-      "explicacao": "Os franceses ergueram o forte de São Luís para sediar a colônia. Os portugueses os expulsaram em 1615."
-    },
-    {
-      "pergunta": "Contra o monopólio de qual empresa se voltaram os revoltosos liderados pelos irmãos Beckman em 1684?",
-      "opcoes": [
-        "Companhia das Índias Ocidentais",
-        "Companhia Geral de Pernambuco e Paraíba",
-        "Companhia de Comércio do Maranhão",
-        "Companhia Geral do Grão-Pará e Maranhão"
-      ],
-      "correta": 2,
-      "explicacao": "Os colonos acusavam a companhia de pagar pouco pelos produtos locais e de falhar no abastecimento da capitania."
-    },
-    {
-      "pergunta": "A elevação de qual povoado à categoria de vila agravou as tensões que levaram à Guerra dos Mascates?",
-      "opcoes": [
-        "Igarassu",
-        "Olinda",
-        "Goiana",
-        "Recife"
-      ],
-      "correta": 3,
-      "explicacao": "A autonomia do Recife favoreceu os comerciantes locais e ameaçou o poder dos senhores de engenho de Olinda."
-    },
-    {
-      "pergunta": "Que órgão criado em 1702 fiscalizava a extração de ouro nas capitanias do Brasil?",
-      "opcoes": [
-        "Junta do Comércio",
-        "Mesa de Inspeção",
-        "Real Erário",
-        "Intendência das Minas"
-      ],
-      "correta": 3,
-      "explicacao": "A Coroa instalou intendências nas capitanias produtoras de ouro para administrar a exploração e garantir a arrecadação."
-    },
-    {
-      "pergunta": "Pelo Tratado de Madri de 1750, que território Portugal entregaria em troca dos Sete Povos das Missões?",
-      "opcoes": [
-        "Ilha de Marajó",
-        "Colônia do Sacramento",
-        "Capitania de São Pedro",
-        "Ilha de Santa Catarina"
-      ],
-      "correta": 1,
-      "explicacao": "O acordo previa a entrega de Sacramento à Espanha e a saída dos guaranis das missões, o que provocou resistência armada."
-    },
-    {
-      "pergunta": "De qual movimento participaram os alfaiates João de Deus do Nascimento e Manuel Faustino, executados em 1799?",
-      "opcoes": [
-        "Conjuração Baiana",
-        "Revolução Pernambucana",
-        "Inconfidência Mineira",
-        "Confederação do Equador"
-      ],
-      "correta": 0,
-      "explicacao": "Os dois alfaiates e dois soldados foram enforcados em Salvador por seu envolvimento no movimento de 1798."
-    },
-    {
-      "pergunta": "A participação de Frei Caneca em qual movimento levou à sua execução no Recife em 1825?",
-      "opcoes": [
-        "Conspiração dos Suassunas",
-        "Confederação do Equador",
-        "Revolução Praieira",
-        "Sabinada"
-      ],
-      "correta": 1,
-      "explicacao": "Frei Caneca defendia a autonomia das províncias e se opôs à centralização política promovida por D. Pedro I."
-    },
-    {
-      "pergunta": "Que instituições substituíram os Conselhos Gerais de Província após o Ato Adicional de 1834?",
-      "opcoes": [
-        "Tribunais de Relação",
-        "Assembleias Legislativas Provinciais",
-        "Câmaras Municipais",
-        "Juntas Governativas Provisórias"
-      ],
-      "correta": 1,
-      "explicacao": "A reforma permitiu às províncias legislar sobre assuntos locais, como a instrução pública e os orçamentos."
-    },
-    {
-      "pergunta": "Em qual levante de 1835 em Salvador as autoridades apreenderam escritos em árabe de africanos muçulmanos?",
-      "opcoes": [
-        "Revolta dos Quebra-Quilos",
-        "Cabanagem",
-        "Balaiada",
-        "Revolta dos Malês"
-      ],
-      "correta": 3,
-      "explicacao": "Africanos muçulmanos, muitos deles nagôs, organizaram o levante. A polícia apreendeu orações e amuletos com inscrições em árabe."
-    },
-    {
-      "pergunta": "Que reforma eleitoral do Império substituiu o voto em dois graus por eleições diretas em 1881?",
-      "opcoes": [
-        "Lei do Terço",
-        "Lei Saraiva",
-        "Lei de Interpretação do Ato Adicional",
-        "Lei dos Círculos"
-      ],
-      "correta": 1,
-      "explicacao": "A Lei Saraiva extinguiu a etapa em que os votantes escolhiam eleitores encarregados de eleger os representantes."
-    },
-    {
-      "pergunta": "Como ficou conhecida a crise especulativa associada à expansão do crédito no início da República brasileira?",
-      "opcoes": [
-        "Política dos Governadores",
-        "Convênio de Taubaté",
-        "Funding Loan",
-        "Encilhamento"
-      ],
-      "correta": 3,
-      "explicacao": "A facilidade para criar empresas e emitir moeda alimentou a especulação com ações, inclusive de negócios que só existiam no papel."
-    },
-    {
-      "pergunta": "Que ferrovia o Brasil se comprometeu a construir ao assinar o Tratado de Petrópolis com a Bolívia em 1903?",
-      "opcoes": [
-        "Noroeste do Brasil",
-        "Vitória a Minas",
-        "Central do Brasil",
-        "Madeira-Mamoré"
-      ],
-      "correta": 3,
-      "explicacao": "A ferrovia contornaria as cachoeiras do rio Madeira e daria à Bolívia uma via de escoamento após a cessão do Acre."
-    },
-    {
-      "pergunta": "Quais estados firmaram o Convênio de Taubaté, em 1906, para sustentar os preços do café?",
-      "opcoes": [
-        "São Paulo, Minas Gerais e Rio de Janeiro",
-        "São Paulo, Paraná e Espírito Santo",
-        "Rio de Janeiro, Paraná e São Paulo",
-        "Minas Gerais, Bahia e Rio de Janeiro"
-      ],
-      "correta": 0,
-      "explicacao": "O plano previa a compra do excedente de café com dinheiro de empréstimos para reduzir a oferta no mercado."
-    },
-    {
-      "pergunta": "Qual documento forjado serviu de pretexto para o golpe que instaurou o Estado Novo no Brasil?",
-      "opcoes": [
-        "Carta de Punta del Este",
-        "Manifesto dos Mineiros",
-        "Plano de Metas",
-        "Plano Cohen"
-      ],
-      "correta": 3,
-      "explicacao": "O capitão Olímpio Mourão Filho redigiu o texto divulgado em 1937 como prova de uma suposta conspiração comunista."
-    },
-    {
-      "pergunta": "Quem chefiou o primeiro gabinete parlamentarista da presidência de João Goulart, em 1961?",
-      "opcoes": [
-        "Brochado da Rocha",
-        "Ranieri Mazzilli",
-        "Hermes Lima",
-        "Tancredo Neves"
-      ],
-      "correta": 3,
-      "explicacao": "O Congresso adotou o parlamentarismo para viabilizar a posse de Goulart. Tancredo foi o primeiro de três chefes de gabinete."
-    },
-    {
-      "pergunta": "Que norma de 1976 restringiu a propaganda eleitoral no rádio e na televisão durante a ditadura militar?",
-      "opcoes": [
-        "Lei Afonso Arinos",
-        "Lei de Anistia",
-        "Lei de Imprensa",
-        "Lei Falcão"
-      ],
-      "correta": 3,
-      "explicacao": "A regra impedia discursos dos candidatos na propaganda eleitoral e limitava o que podia ser divulgado sobre eles."
-    },
-    {
-      "pergunta": "Que deputado apresentou a proposta de eleições diretas para presidente votada pela Câmara em abril de 1984?",
-      "opcoes": [
-        "Teotônio Vilela",
-        "Ulysses Guimarães",
-        "Florestan Fernandes",
-        "Dante de Oliveira"
-      ],
-      "correta": 3,
-      "explicacao": "A emenda recebeu 298 votos favoráveis, 22 a menos do que precisava para seguir ao Senado."
-    },
-    {
+      "tema": "antiguidade",
       "pergunta": "Que povo enfrentou as tropas de Ramsés II na batalha de Kadesh, no século XIII a.C.?",
       "opcoes": [
         "Hititas",
@@ -1303,6 +2261,7 @@
       "explicacao": "Egípcios e hititas disputavam o controle de rotas e cidades na região da atual Síria."
     },
     {
+      "tema": "antiguidade",
       "pergunta": "Em qual cidade assíria o rei Assurbanípal reuniu uma biblioteca com textos como a Epopeia de Gilgámesh?",
       "opcoes": [
         "Ur",
@@ -1314,6 +2273,7 @@
       "explicacao": "Escavações em Nínive revelaram milhares de fragmentos de tabuletas de argila com escrita cuneiforme."
     },
     {
+      "tema": "antiguidade",
       "pergunta": "Como eram chamados os governadores provinciais do Império Persa aquemênida?",
       "opcoes": [
         "Éforos",
@@ -1325,6 +2285,7 @@
       "explicacao": "Dario I organizou a administração em províncias cujos governadores supervisionavam os tributos e a ordem local."
     },
     {
+      "tema": "antiguidade",
       "pergunta": "Que governante lamentou em um édito as mortes causadas pela conquista de Kalinga, na Índia antiga?",
       "opcoes": [
         "Chandragupta Máuria",
@@ -1336,6 +2297,7 @@
       "explicacao": "No século III a.C., Ashoka mandou gravar em rocha um relato sobre o sofrimento causado pela guerra."
     },
     {
+      "tema": "antiguidade",
       "pergunta": "Qual reformador dividiu os cidadãos de Atenas em dez tribos no fim do século VI a.C.?",
       "opcoes": [
         "Sólon",
@@ -1347,6 +2309,7 @@
       "explicacao": "As novas tribos reuniam comunidades da cidade, do litoral e do interior, enfraquecendo antigas divisões regionais."
     },
     {
+      "tema": "antiguidade",
       "pergunta": "Que imperador romano instituiu a Tetrarquia, com dois augustos e dois césares, em 293?",
       "opcoes": [
         "Aureliano",
@@ -1358,6 +2321,7 @@
       "explicacao": "O sistema distribuía o comando do Império entre quatro governantes para facilitar a defesa e organizar a sucessão."
     },
     {
+      "tema": "antiguidade",
       "pergunta": "Em que reino africano o rei Ezana adotou o cristianismo no século IV?",
       "opcoes": [
         "Axum",
@@ -1369,6 +2333,163 @@
       "explicacao": "Moedas do reinado de Ezana, no norte do atual território etíope, passaram a exibir a cruz cristã."
     },
     {
+      "tema": "antiguidade",
+      "pergunta": "Que faraó tentou impor o culto exclusivo ao deus Aton?",
+      "opcoes": [
+        "Tutancâmon",
+        "Ramsés II",
+        "Akhenaton",
+        "Tutmés III"
+      ],
+      "correta": 2,
+      "explicacao": "A reforma religiosa do século XIV a.C. levou a capital para Amarna e foi revertida após sua morte."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Que povo germânico, liderado por Alarico, saqueou Roma em 410?",
+      "opcoes": [
+        "Visigodos",
+        "Vândalos",
+        "Ostrogodos",
+        "Francos"
+      ],
+      "correta": 0,
+      "explicacao": "Era a primeira vez em cerca de 800 anos que Roma caía diante de um inimigo estrangeiro."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Qual chefe gaulês se rendeu a Júlio César após o cerco de Alésia, em 52 a.C.?",
+      "opcoes": [
+        "Breno",
+        "Boudica",
+        "Vercingetórix",
+        "Armínio"
+      ],
+      "correta": 2,
+      "explicacao": "A derrota completou a conquista romana da Gália, narrada por César em seus Comentários."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Que líder germânico destruiu três legiões romanas na floresta de Teutoburgo, em 9 d.C.?",
+      "opcoes": [
+        "Vercingetórix",
+        "Odoacro",
+        "Armínio",
+        "Alarico"
+      ],
+      "correta": 2,
+      "explicacao": "O desastre levou Roma a desistir de conquistar a Germânia além do rio Reno."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Quais irmãos, tribunos da plebe, propuseram reformas agrárias em Roma no século II a.C.?",
+      "opcoes": [
+        "Mário e Sula",
+        "Bruto e Cássio",
+        "Tibério e Caio Graco",
+        "Cipião e Catão"
+      ],
+      "correta": 2,
+      "explicacao": "Ambos morreram em meio à violência política, prenúncio das guerras civis da República."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Que legislador ateniense aboliu a escravidão por dívidas no início do século VI a.C.?",
+      "opcoes": [
+        "Péricles",
+        "Clístenes",
+        "Drácon",
+        "Sólon"
+      ],
+      "correta": 3,
+      "explicacao": "Suas reformas também dividiram os cidadãos em classes de acordo com a renda."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Que estadista dominou a política ateniense no século V a.C. e promoveu a construção do Partenon?",
+      "opcoes": [
+        "Sólon",
+        "Péricles",
+        "Drácon",
+        "Temístocles"
+      ],
+      "correta": 1,
+      "explicacao": "Sob sua liderança, Atenas viveu o auge da democracia e da influência cultural."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Qual civilização da Idade do Bronze, centrada em Creta, construiu o palácio de Cnossos?",
+      "opcoes": [
+        "Hitita",
+        "Micênica",
+        "Minoica",
+        "Fenícia"
+      ],
+      "correta": 2,
+      "explicacao": "O nome deriva do lendário rei Minos, associado ao mito do Minotauro."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Qual civilização ergueu cidades planejadas como Mohenjo-Daro, no atual Paquistão?",
+      "opcoes": [
+        "Império Máuria",
+        "Império Gupta",
+        "Civilização do Vale do Indo",
+        "Império Cuchana"
+      ],
+      "correta": 2,
+      "explicacao": "Entre cerca de 2600 e 1900 a.C., suas cidades tinham ruas retas e sistemas de esgoto."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Que dinastia chinesa, contemporânea de Roma, deu nome ao principal grupo étnico da China?",
+      "opcoes": [
+        "Han",
+        "Qin",
+        "Ming",
+        "Tang"
+      ],
+      "correta": 0,
+      "explicacao": "Entre 206 a.C. e 220 d.C., os Han expandiram o comércio com a Ásia Central pela Rota da Seda."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Que rei persa iniciou a construção de Persépolis por volta de 518 a.C.?",
+      "opcoes": [
+        "Dario I",
+        "Ciro II",
+        "Xerxes I",
+        "Cambises II"
+      ],
+      "correta": 0,
+      "explicacao": "Capital cerimonial dos reis persas, Persépolis foi incendiada por Alexandre em 330 a.C."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Que rei persa conquistou a Babilônia em 539 a.C. e permitiu o retorno dos judeus exilados?",
+      "opcoes": [
+        "Xerxes I",
+        "Dario I",
+        "Ciro II",
+        "Nabucodonosor II"
+      ],
+      "correta": 2,
+      "explicacao": "O chamado Cilindro de Ciro costuma ser citado como exemplo de sua política de tolerância."
+    },
+    {
+      "tema": "antiguidade",
+      "pergunta": "Em qual batalha naval de 31 a.C. Otaviano derrotou Marco Antônio e Cleópatra?",
+      "opcoes": [
+        "Salamina",
+        "Áccio",
+        "Zama",
+        "Canas"
+      ],
+      "correta": 1,
+      "explicacao": "A vitória deu a Otaviano o controle do mundo romano e abriu caminho para o Império."
+    },
+    {
+      "tema": "medieval",
       "pergunta": "Qual dinastia governava o califado quando Almansor fundou Bagdá, em 762?",
       "opcoes": [
         "Abássida",
@@ -1380,6 +2501,7 @@
       "explicacao": "O califa escolheu uma área às margens do Tigre para construir uma nova sede do governo abássida."
     },
     {
+      "tema": "medieval",
       "pergunta": "Que tratado dividiu o Império Carolíngio entre três netos de Carlos Magno em 843?",
       "opcoes": [
         "Tratado de Meerssen",
@@ -1391,6 +2513,7 @@
       "explicacao": "Lotário ficou com a faixa central, Luís com a porção oriental e Carlos com a parte ocidental."
     },
     {
+      "tema": "medieval",
       "pergunta": "Que exército foi derrotado pelas forças de Otão I em Lechfeld, em 955?",
       "opcoes": [
         "Magiar",
@@ -1402,6 +2525,7 @@
       "explicacao": "A vitória de Otão perto de Augsburgo conteve as incursões dos magiares, ancestrais dos húngaros, na Europa Ocidental."
     },
     {
+      "tema": "medieval",
       "pergunta": "Qual império do Sudeste Asiático ergueu o templo de Angkor Wat no século XII?",
       "opcoes": [
         "Majapahit",
@@ -1413,6 +2537,7 @@
       "explicacao": "O rei Suryavarman II mandou construir o templo no atual Camboja. Inicialmente hindu, o santuário passou ao culto budista."
     },
     {
+      "tema": "medieval",
       "pergunta": "Que soberano da África Ocidental ganhou fama pelo ouro distribuído durante a peregrinação a Meca em 1324?",
       "opcoes": [
         "Sundiata Keita",
@@ -1424,6 +2549,7 @@
       "explicacao": "A comitiva do imperador do Mali passou pelo Cairo e impressionou os cronistas pela quantidade de ouro que transportava."
     },
     {
+      "tema": "medieval",
       "pergunta": "A que povo os arqueólogos associam as grandes muralhas de pedra do Grande Zimbábue?",
       "opcoes": [
         "Akan",
@@ -1435,6 +2561,7 @@
       "explicacao": "Os ancestrais dos xonas ergueram um centro urbano com grandes muros de blocos de granito encaixados sem argamassa."
     },
     {
+      "tema": "medieval",
       "pergunta": "Que porto suaíli, hoje na Tanzânia, prosperou com o comércio de ouro e porcelana no oceano Índico?",
       "opcoes": [
         "Kilwa Kisiwani",
@@ -1446,6 +2573,7 @@
       "explicacao": "Mercadores de Kilwa negociavam ouro do interior africano e recebiam produtos da Arábia, da Pérsia e da China."
     },
     {
+      "tema": "medieval",
       "pergunta": "Qual dinastia chinesa patrocinou as expedições marítimas do almirante Zheng He no século XV?",
       "opcoes": [
         "Qing",
@@ -1457,6 +2585,223 @@
       "explicacao": "As frotas de Zheng He cruzaram o oceano Índico e alcançaram portos da costa oriental da África."
     },
     {
+      "tema": "medieval",
+      "pergunta": "Quem fundou a dinastia de Avis, aclamado rei de Portugal após a crise de 1383–1385?",
+      "opcoes": [
+        "D. Manuel I",
+        "D. João I",
+        "D. Afonso Henriques",
+        "D. Sebastião"
+      ],
+      "correta": 1,
+      "explicacao": "A vitória em Aljubarrota, em 1385, garantiu a independência portuguesa diante de Castela."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Que dinastia muçulmana ergueu o palácio de Alhambra, em Granada?",
+      "opcoes": [
+        "Otomana",
+        "Nacérida",
+        "Almóada",
+        "Omíada"
+      ],
+      "correta": 1,
+      "explicacao": "Os nacéridas governaram o Reino de Granada do século XIII até 1492."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Que acordo de 1122 encerrou a Querela das Investiduras entre o papa e o imperador?",
+      "opcoes": [
+        "Pragmática Sanção de Bourges",
+        "Concordata de Worms",
+        "Tratado de Verdun",
+        "Bula Unam Sanctam"
+      ],
+      "correta": 1,
+      "explicacao": "O acordo separou a investidura espiritual, feita pela Igreja, da investidura temporal, feita pelo imperador."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Qual papa convocou a Primeira Cruzada no Concílio de Clermont, em 1095?",
+      "opcoes": [
+        "Inocêncio III",
+        "Leão III",
+        "Gregório VII",
+        "Urbano II"
+      ],
+      "correta": 3,
+      "explicacao": "O apelo respondia ao pedido de ajuda do imperador bizantino Aleixo I contra os turcos seljúcidas."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Que dinastia proclamou o Califado de Córdoba em 929?",
+      "opcoes": [
+        "Abássida",
+        "Omíada",
+        "Fatímida",
+        "Almorávida"
+      ],
+      "correta": 1,
+      "explicacao": "Com Abd al-Rahman III, Córdoba tornou-se uma das maiores e mais ricas cidades da Europa."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Qual príncipe de Kiev se converteu ao cristianismo ortodoxo por volta de 988?",
+      "opcoes": [
+        "Iaroslau, o Sábio",
+        "Vladimir I",
+        "Alexandre Nevski",
+        "Ivã, o Terrível"
+      ],
+      "correta": 1,
+      "explicacao": "A conversão aproximou a Rus de Kiev de Bizâncio e moldou as culturas russa e ucraniana."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Como ficou conhecida a revolta de 1381, na Inglaterra, liderada por Wat Tyler?",
+      "opcoes": [
+        "Guerra das Rosas",
+        "Revolta dos Ciompi",
+        "Revolta dos Camponeses",
+        "Jacquerie"
+      ],
+      "correta": 2,
+      "explicacao": "Motivado por um imposto por cabeça, o levante chegou a ocupar Londres antes de ser reprimido."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Que crise levou a Igreja a ter papas rivais em Roma e Avignon entre 1378 e 1417?",
+      "opcoes": [
+        "Querela das Investiduras",
+        "Reforma Protestante",
+        "Grande Cisma do Ocidente",
+        "Cisma do Oriente"
+      ],
+      "correta": 2,
+      "explicacao": "O Concílio de Constança resolveu a crise com a eleição de Martinho V, em 1417."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Que clã fundou o primeiro xogunato do Japão, em Kamakura, no fim do século XII?",
+      "opcoes": [
+        "Ashikaga",
+        "Fujiwara",
+        "Minamoto",
+        "Tokugawa"
+      ],
+      "correta": 2,
+      "explicacao": "Minamoto no Yoritomo recebeu o título de xógum em 1192, inaugurando o governo dos guerreiros."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Que viajante marroquino do século XIV percorreu terras da África à China e as descreveu na Rihla?",
+      "opcoes": [
+        "Al-Idrisi",
+        "Marco Polo",
+        "Ibn Battuta",
+        "Ibn Khaldun"
+      ],
+      "correta": 2,
+      "explicacao": "Durante quase 30 anos, visitou o mundo islâmico e além, incluindo a Índia, as Maldivas e a África Ocidental."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Qual batalha de 1212 marcou uma vitória decisiva dos reinos cristãos sobre os almóadas?",
+      "opcoes": [
+        "Navas de Tolosa",
+        "Aljubarrota",
+        "Ourique",
+        "Covadonga"
+      ],
+      "correta": 0,
+      "explicacao": "A coalizão liderada por Afonso VIII de Castela abriu caminho para a conquista da Andaluzia."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Que batalha de 1071 abriu a Anatólia aos turcos seljúcidas?",
+      "opcoes": [
+        "Nicópolis",
+        "Kosovo",
+        "Hattin",
+        "Manzikert"
+      ],
+      "correta": 3,
+      "explicacao": "A derrota e a captura do imperador bizantino Romano IV enfraqueceram Bizâncio na Ásia Menor."
+    },
+    {
+      "tema": "medieval",
+      "pergunta": "Em qual batalha de 1260 os mamelucos do Egito detiveram o avanço mongol?",
+      "opcoes": [
+        "Legnica",
+        "Manzikert",
+        "Ain Jalut",
+        "Kalka"
+      ],
+      "correta": 2,
+      "explicacao": "Travada na Palestina, foi uma das primeiras grandes derrotas dos mongóis em campo aberto."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Como se chamava o projeto colonial francês que deu origem a São Luís, no Maranhão, em 1612?",
+      "opcoes": [
+        "França Equinocial",
+        "Nova França",
+        "França Antártica",
+        "França Austral"
+      ],
+      "correta": 0,
+      "explicacao": "Os franceses ergueram o forte de São Luís para sediar a colônia. Os portugueses os expulsaram em 1615."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Contra o monopólio de qual empresa se voltaram os revoltosos liderados pelos irmãos Beckman em 1684?",
+      "opcoes": [
+        "Companhia das Índias Ocidentais",
+        "Companhia Geral de Pernambuco e Paraíba",
+        "Companhia de Comércio do Maranhão",
+        "Companhia Geral do Grão-Pará e Maranhão"
+      ],
+      "correta": 2,
+      "explicacao": "Os colonos acusavam a companhia de pagar pouco pelos produtos locais e de falhar no abastecimento da capitania."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "A elevação de qual povoado à categoria de vila agravou as tensões que levaram à Guerra dos Mascates?",
+      "opcoes": [
+        "Igarassu",
+        "Olinda",
+        "Goiana",
+        "Recife"
+      ],
+      "correta": 3,
+      "explicacao": "A autonomia do Recife favoreceu os comerciantes locais e ameaçou o poder dos senhores de engenho de Olinda."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Que órgão criado em 1702 fiscalizava a extração de ouro nas capitanias do Brasil?",
+      "opcoes": [
+        "Junta do Comércio",
+        "Mesa de Inspeção",
+        "Real Erário",
+        "Intendência das Minas"
+      ],
+      "correta": 3,
+      "explicacao": "A Coroa instalou intendências nas capitanias produtoras de ouro para administrar a exploração e garantir a arrecadação."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Pelo Tratado de Madri de 1750, que território Portugal entregaria em troca dos Sete Povos das Missões?",
+      "opcoes": [
+        "Ilha de Marajó",
+        "Colônia do Sacramento",
+        "Capitania de São Pedro",
+        "Ilha de Santa Catarina"
+      ],
+      "correta": 1,
+      "explicacao": "O acordo previa a entrega de Sacramento à Espanha e a saída dos guaranis das missões, o que provocou resistência armada."
+    },
+    {
+      "tema": "modernidade",
       "pergunta": "Qual reino africano tinha em Abomé o centro de uma rede de palácios reais a partir do século XVII?",
       "opcoes": [
         "Oió",
@@ -1468,6 +2813,7 @@
       "explicacao": "Sucessivos soberanos do Daomé ergueram palácios em Abomé, cidade situada na atual República do Benim."
     },
     {
+      "tema": "modernidade",
       "pergunta": "Que monarca do Império Mogol construiu em Fatehpur Sikri uma casa para debates religiosos no século XVI?",
       "opcoes": [
         "Akbar",
@@ -1479,6 +2825,7 @@
       "explicacao": "Akbar convidou representantes de diferentes tradições religiosas para discutir suas crenças na corte."
     },
     {
+      "tema": "modernidade",
       "pergunta": "Que cidade o xá Abbas I transformou em capital da Pérsia safávida no fim do século XVI?",
       "opcoes": [
         "Tabriz",
@@ -1490,6 +2837,7 @@
       "explicacao": "Abbas promoveu a construção de palácios, mesquitas e mercados ao redor de uma grande praça em Isfahan."
     },
     {
+      "tema": "modernidade",
       "pergunta": "Como se chamava o recrutamento de indígenas para o trabalho por turnos nas minas de Potosí?",
       "opcoes": [
         "Encomienda",
@@ -1501,6 +2849,7 @@
       "explicacao": "Os espanhóis adaptaram uma obrigação de trabalho de origem andina para mobilizar trabalhadores indígenas nas minas de prata."
     },
     {
+      "tema": "modernidade",
       "pergunta": "Que conjunto de tratados encerrou a Guerra dos Trinta Anos em 1648?",
       "opcoes": [
         "Paz de Augsburgo",
@@ -1512,6 +2861,7 @@
       "explicacao": "As negociações em Münster e Osnabrück redefiniram o equilíbrio político e religioso no Sacro Império."
     },
     {
+      "tema": "modernidade",
       "pergunta": "Qual batalha de 1757 fortaleceu o domínio da Companhia Britânica das Índias Orientais em Bengala?",
       "opcoes": [
         "Plassey",
@@ -1523,6 +2873,271 @@
       "explicacao": "As tropas de Robert Clive derrotaram o governante de Bengala com a ajuda de conspiradores de sua corte."
     },
     {
+      "tema": "modernidade",
+      "pergunta": "Que édito de 1598 concedeu liberdade de culto aos huguenotes na França?",
+      "opcoes": [
+        "Édito de Fontainebleau",
+        "Édito de Worms",
+        "Édito de Milão",
+        "Édito de Nantes"
+      ],
+      "correta": 3,
+      "explicacao": "Assinado por Henrique IV, foi revogado por Luís XIV em 1685."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Que acordo de 1555 permitiu aos príncipes do Sacro Império escolher entre catolicismo e luteranismo?",
+      "opcoes": [
+        "Dieta de Worms",
+        "Paz de Vestfália",
+        "Paz de Augsburgo",
+        "Édito de Nantes"
+      ],
+      "correta": 2,
+      "explicacao": "O princípio \"cuius regio, eius religio\" vinculava a religião dos súditos à de seu governante."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Que batalha naval de 1571 opôs a Liga Santa ao Império Otomano?",
+      "opcoes": [
+        "Trafalgar",
+        "Preveza",
+        "Lepanto",
+        "Mohács"
+      ],
+      "correta": 2,
+      "explicacao": "A vitória cristã, da qual participou Miguel de Cervantes, conteve temporariamente a expansão naval otomana."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Em qual batalha de 1578, no Marrocos, desapareceu o rei D. Sebastião?",
+      "opcoes": [
+        "Toro",
+        "Ourique",
+        "Aljubarrota",
+        "Alcácer-Quibir"
+      ],
+      "correta": 3,
+      "explicacao": "A morte do rei sem herdeiros alimentou o sebastianismo e uma grave crise sucessória."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Que batalhas de 1648 e 1649 foram decisivas para a expulsão dos holandeses de Pernambuco?",
+      "opcoes": [
+        "Riachuelo",
+        "Tuiuti",
+        "Guararapes",
+        "Jenipapo"
+      ],
+      "correta": 2,
+      "explicacao": "Tropas luso-brasileiras com líderes como Filipe Camarão e Henrique Dias venceram em Jaboatão; a rendição holandesa veio em 1654."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Contra a instalação de quê protestaram os revoltosos liderados por Filipe dos Santos em Vila Rica, em 1720?",
+      "opcoes": [
+        "Engenhos reais",
+        "Casas de Fundição",
+        "Companhias de Comércio",
+        "Alfândegas"
+      ],
+      "correta": 1,
+      "explicacao": "As casas de fundição transformavam o ouro em barras já descontado o quinto, o que dificultava o contrabando."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Qual czar fundou São Petersburgo em 1703?",
+      "opcoes": [
+        "Alexandre I",
+        "Pedro, o Grande",
+        "Ivã, o Terrível",
+        "Catarina II"
+      ],
+      "correta": 1,
+      "explicacao": "A nova capital simbolizava sua política de ocidentalização e modernização da Rússia."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Qual imperador inca foi capturado por Francisco Pizarro em Cajamarca, em 1532?",
+      "opcoes": [
+        "Montezuma II",
+        "Túpac Amaru",
+        "Atahualpa",
+        "Pachacuti"
+      ],
+      "correta": 2,
+      "explicacao": "Mesmo após pagar um enorme resgate em ouro e prata, ele foi executado em 1533."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Que frade dominicano denunciou a violência contra os indígenas na Brevíssima relação da destruição das Índias?",
+      "opcoes": [
+        "Antônio Vieira",
+        "José de Anchieta",
+        "Francisco de Vitória",
+        "Bartolomeu de las Casas"
+      ],
+      "correta": 3,
+      "explicacao": "Publicada em 1552, a obra influenciou os debates sobre a legitimidade da conquista espanhola."
+    },
+    {
+      "tema": "modernidade",
+      "pergunta": "Qual guerra, travada entre 1701 e 1714, terminou com os tratados de Utrecht?",
+      "opcoes": [
+        "Guerra dos Sete Anos",
+        "Guerra de Sucessão Austríaca",
+        "Guerra de Sucessão Espanhola",
+        "Guerra dos Trinta Anos"
+      ],
+      "correta": 2,
+      "explicacao": "Os acordos reconheceram Filipe V como rei da Espanha, mas impediram a união das coroas francesa e espanhola."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "De qual movimento participaram os alfaiates João de Deus do Nascimento e Manuel Faustino, executados em 1799?",
+      "opcoes": [
+        "Conjuração Baiana",
+        "Revolução Pernambucana",
+        "Inconfidência Mineira",
+        "Confederação do Equador"
+      ],
+      "correta": 0,
+      "explicacao": "Os dois alfaiates e dois soldados foram enforcados em Salvador por seu envolvimento no movimento de 1798."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "A participação de Frei Caneca em qual movimento levou à sua execução no Recife em 1825?",
+      "opcoes": [
+        "Conspiração dos Suassunas",
+        "Confederação do Equador",
+        "Revolução Praieira",
+        "Sabinada"
+      ],
+      "correta": 1,
+      "explicacao": "Frei Caneca defendia a autonomia das províncias e se opôs à centralização política promovida por D. Pedro I."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Que instituições substituíram os Conselhos Gerais de Província após o Ato Adicional de 1834?",
+      "opcoes": [
+        "Tribunais de Relação",
+        "Assembleias Legislativas Provinciais",
+        "Câmaras Municipais",
+        "Juntas Governativas Provisórias"
+      ],
+      "correta": 1,
+      "explicacao": "A reforma permitiu às províncias legislar sobre assuntos locais, como a instrução pública e os orçamentos."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Em qual levante de 1835 em Salvador as autoridades apreenderam escritos em árabe de africanos muçulmanos?",
+      "opcoes": [
+        "Revolta dos Quebra-Quilos",
+        "Cabanagem",
+        "Balaiada",
+        "Revolta dos Malês"
+      ],
+      "correta": 3,
+      "explicacao": "Africanos muçulmanos, muitos deles nagôs, organizaram o levante. A polícia apreendeu orações e amuletos com inscrições em árabe."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Que reforma eleitoral do Império substituiu o voto em dois graus por eleições diretas em 1881?",
+      "opcoes": [
+        "Lei do Terço",
+        "Lei Saraiva",
+        "Lei de Interpretação do Ato Adicional",
+        "Lei dos Círculos"
+      ],
+      "correta": 1,
+      "explicacao": "A Lei Saraiva extinguiu a etapa em que os votantes escolhiam eleitores encarregados de eleger os representantes."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Como ficou conhecida a crise especulativa associada à expansão do crédito no início da República brasileira?",
+      "opcoes": [
+        "Política dos Governadores",
+        "Convênio de Taubaté",
+        "Funding Loan",
+        "Encilhamento"
+      ],
+      "correta": 3,
+      "explicacao": "A facilidade para criar empresas e emitir moeda alimentou a especulação com ações, inclusive de negócios que só existiam no papel."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Que ferrovia o Brasil se comprometeu a construir ao assinar o Tratado de Petrópolis com a Bolívia em 1903?",
+      "opcoes": [
+        "Noroeste do Brasil",
+        "Vitória a Minas",
+        "Central do Brasil",
+        "Madeira-Mamoré"
+      ],
+      "correta": 3,
+      "explicacao": "A ferrovia contornaria as cachoeiras do rio Madeira e daria à Bolívia uma via de escoamento após a cessão do Acre."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Quais estados firmaram o Convênio de Taubaté, em 1906, para sustentar os preços do café?",
+      "opcoes": [
+        "São Paulo, Minas Gerais e Rio de Janeiro",
+        "São Paulo, Paraná e Espírito Santo",
+        "Rio de Janeiro, Paraná e São Paulo",
+        "Minas Gerais, Bahia e Rio de Janeiro"
+      ],
+      "correta": 0,
+      "explicacao": "O plano previa a compra do excedente de café com dinheiro de empréstimos para reduzir a oferta no mercado."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Qual documento forjado serviu de pretexto para o golpe que instaurou o Estado Novo no Brasil?",
+      "opcoes": [
+        "Carta de Punta del Este",
+        "Manifesto dos Mineiros",
+        "Plano de Metas",
+        "Plano Cohen"
+      ],
+      "correta": 3,
+      "explicacao": "O capitão Olímpio Mourão Filho redigiu o texto divulgado em 1937 como prova de uma suposta conspiração comunista."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Quem chefiou o primeiro gabinete parlamentarista da presidência de João Goulart, em 1961?",
+      "opcoes": [
+        "Brochado da Rocha",
+        "Ranieri Mazzilli",
+        "Hermes Lima",
+        "Tancredo Neves"
+      ],
+      "correta": 3,
+      "explicacao": "O Congresso adotou o parlamentarismo para viabilizar a posse de Goulart. Tancredo foi o primeiro de três chefes de gabinete."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Que norma de 1976 restringiu a propaganda eleitoral no rádio e na televisão durante a ditadura militar?",
+      "opcoes": [
+        "Lei Afonso Arinos",
+        "Lei de Anistia",
+        "Lei de Imprensa",
+        "Lei Falcão"
+      ],
+      "correta": 3,
+      "explicacao": "A regra impedia discursos dos candidatos na propaganda eleitoral e limitava o que podia ser divulgado sobre eles."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Que deputado apresentou a proposta de eleições diretas para presidente votada pela Câmara em abril de 1984?",
+      "opcoes": [
+        "Teotônio Vilela",
+        "Ulysses Guimarães",
+        "Florestan Fernandes",
+        "Dante de Oliveira"
+      ],
+      "correta": 3,
+      "explicacao": "A emenda recebeu 298 votos favoráveis, 22 a menos do que precisava para seguir ao Senado."
+    },
+    {
+      "tema": "contemporaneidade",
       "pergunta": "Em qual batalha de 1819 o exército de Bolívar abriu caminho para a tomada de Bogotá?",
       "opcoes": [
         "Pichincha",
@@ -1534,6 +3149,7 @@
       "explicacao": "A vitória na ponte de Boyacá desarticulou as forças realistas que protegiam a capital de Nova Granada."
     },
     {
+      "tema": "contemporaneidade",
       "pergunta": "Qual tratado encerrou a Primeira Guerra do Ópio entre o Reino Unido e a China em 1842?",
       "opcoes": [
         "Convenção de Pequim",
@@ -1545,6 +3161,7 @@
       "explicacao": "A China cedeu a ilha de Hong Kong ao Reino Unido e abriu cinco portos ao comércio britânico."
     },
     {
+      "tema": "contemporaneidade",
       "pergunta": "Que tratado pôs fim à guerra entre México e Estados Unidos em 1848?",
       "opcoes": [
         "Tratado de Gadsden",
@@ -1556,6 +3173,7 @@
       "explicacao": "O México cedeu uma vasta região que incluía a atual Califórnia e reconheceu o rio Grande como limite do Texas."
     },
     {
+      "tema": "contemporaneidade",
       "pergunta": "Qual país africano derrotou as forças italianas na batalha de Ádua em 1896?",
       "opcoes": [
         "Líbia",
@@ -1567,6 +3185,7 @@
       "explicacao": "A vitória do exército de Menelik II obrigou a Itália a reconhecer a independência etíope."
     },
     {
+      "tema": "contemporaneidade",
       "pergunta": "Que tratado encerrou a Guerra Russo-Japonesa em 1905, com mediação de Theodore Roosevelt?",
       "opcoes": [
         "Tratado de Portsmouth",
@@ -1578,6 +3197,7 @@
       "explicacao": "A Rússia cedeu ao Japão a parte sul da ilha de Sacalina e reconheceu sua posição dominante na Coreia."
     },
     {
+      "tema": "contemporaneidade",
       "pergunta": "Qual líder da Revolução Mexicana lançou o Plano de Ayala em 1911 para reivindicar a restituição de terras?",
       "opcoes": [
         "Emiliano Zapata",
@@ -1589,6 +3209,7 @@
       "explicacao": "Os zapatistas exigiam a devolução das terras, matas e águas que grandes proprietários haviam tomado das comunidades."
     },
     {
+      "tema": "contemporaneidade",
       "pergunta": "A que país a Alemanha propôs uma aliança contra os EUA no Telegrama Zimmermann de 1917?",
       "opcoes": [
         "Espanha",
@@ -1600,6 +3221,7 @@
       "explicacao": "Berlim prometia ajudar o México a recuperar o Texas, o Arizona e o Novo México em caso de vitória."
     },
     {
+      "tema": "contemporaneidade",
       "pergunta": "Que tratado formalizou a saída da Rússia da Primeira Guerra Mundial em março de 1918?",
       "opcoes": [
         "Sèvres",
@@ -1611,6 +3233,7 @@
       "explicacao": "O governo bolchevique aceitou grandes perdas territoriais para encerrar a guerra com as Potências Centrais."
     },
     {
+      "tema": "contemporaneidade",
       "pergunta": "Qual batalha de 1954 precipitou o fim do domínio colonial francês na Indochina?",
       "opcoes": [
         "Dien Bien Phu",
@@ -1622,6 +3245,7 @@
       "explicacao": "As forças do Viet Minh cercaram e derrotaram a guarnição francesa pouco antes dos acordos de Genebra."
     },
     {
+      "tema": "contemporaneidade",
       "pergunta": "Em que cidade da Indonésia se reuniram representantes de 29 países africanos e asiáticos em abril de 1955?",
       "opcoes": [
         "Surabaia",
@@ -1633,6 +3257,7 @@
       "explicacao": "A conferência discutiu descolonização, cooperação econômica e a posição dos novos Estados diante da Guerra Fria."
     },
     {
+      "tema": "contemporaneidade",
       "pergunta": "Que dirigente egípcio anunciou a nacionalização da Companhia do Canal de Suez em 1956?",
       "opcoes": [
         "Gamal Abdel Nasser",
@@ -1644,6 +3269,7 @@
       "explicacao": "A decisão desencadeou uma crise que levou Israel, França e Reino Unido a intervir militarmente no Egito."
     },
     {
+      "tema": "contemporaneidade",
       "pergunta": "Como ficou conhecido o período de reformas liderado por Alexander Dubček na Tchecoslováquia em 1968?",
       "opcoes": [
         "Primavera de Praga",
@@ -1653,6 +3279,30 @@
       ],
       "correta": 0,
       "explicacao": "A tentativa de ampliar as liberdades políticas foi interrompida pela invasão de tropas lideradas pela União Soviética."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Que acordos de 1993 levaram ao reconhecimento mútuo entre Israel e a OLP?",
+      "opcoes": [
+        "Acordos de Camp David",
+        "Acordos de Oslo",
+        "Acordos de Dayton",
+        "Acordos de Évian"
+      ],
+      "correta": 1,
+      "explicacao": "Negociados em segredo na Noruega, foram assinados na Casa Branca por Yitzhak Rabin e Yasser Arafat."
+    },
+    {
+      "tema": "contemporaneidade",
+      "pergunta": "Que tratado de 1992 criou a União Europeia?",
+      "opcoes": [
+        "Tratado de Lisboa",
+        "Tratado de Roma",
+        "Acordo de Schengen",
+        "Tratado de Maastricht"
+      ],
+      "correta": 3,
+      "explicacao": "O acordo instituiu a cidadania europeia e definiu o caminho para a moeda única, o euro."
     }
   ]
 }

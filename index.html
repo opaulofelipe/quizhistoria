@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8e7c9">
-  <meta name="description" content="Responda a 15 perguntas de História do Brasil e do mundo. Do nível fácil ao difícil, você tem três ajudas para usar.">
+  <meta name="description" content="Responda a 15 perguntas de História do Brasil e do mundo. Escolha entre Antiguidade, Medieval, Modernidade e Contemporaneidade, do nível fácil ao difícil, com três ajudas para usar.">
   <title>Quiz de História</title>
   <link rel="icon" href="assets/icone.svg" type="image/svg+xml">
   <link rel="preload" href="assets/panorama.webp" as="image">
@@ -44,6 +44,11 @@
     <section class="cartao" aria-label="Quiz de História">
       <div id="carregando" role="status">Carregando perguntas…</div>
       <noscript>Ative o JavaScript para jogar.</noscript>
+      <div id="inicio" hidden>
+        <h2 id="titulo-inicio" tabindex="-1">Escolha um período</h2>
+        <p>Cada partida tem 15 perguntas: 5 fáceis, 5 médias e 5 difíceis.</p>
+        <div id="periodos" role="group" aria-labelledby="titulo-inicio"></div>
+      </div>
       <div id="jogo" hidden>
         <header>
           <div class="posicao">
@@ -56,6 +61,7 @@
           </div>
         </header>
         <div id="progresso" aria-hidden="true"></div>
+        <p id="tema"></p>
         <h2 id="pergunta" tabindex="-1"></h2>
         <div id="opcoes" role="group" aria-labelledby="pergunta"></div>
         <div class="divisor" aria-hidden="true"><span></span></div>
@@ -84,10 +90,14 @@
         <svg class="icone" aria-hidden="true"><use href="#trofeu"/></svg>
         <h2 id="titulo-final" tabindex="-1"></h2>
         <p id="total"></p>
+        <p id="periodo-final"></p>
         <ul id="desempenho"></ul>
-        <button id="repetir" class="principal">
-          <svg class="icone" aria-hidden="true"><use href="#reinicio"/></svg>Jogar novamente
-        </button>
+        <div class="acoes">
+          <button id="trocar" class="cancelar">Trocar período</button>
+          <button id="repetir" class="principal">
+            <svg class="icone" aria-hidden="true"><use href="#reinicio"/></svg>Jogar novamente
+          </button>
+        </div>
       </div>
     </section>
     <div id="anuncio" class="leitor" role="status" aria-atomic="true"></div>
@@ -95,6 +105,7 @@
 
   <dialog id="instrucoes" aria-labelledby="sobre">
     <h2 id="sobre">Como jogar</h2>
+    <p>Escolha um período — Antiguidade, Medieval, Modernidade ou Contemporaneidade — ou jogue com todos misturados.</p>
     <p>São 15 perguntas sorteadas. Primeiro vêm 5 fáceis, depois 5 médias e, por último, 5 difíceis.</p>
     <p>Toque em uma opção para responder. Cada acerto vale um ponto. Mesmo se errar, você continua na partida.</p>
     <p>A <strong>ajuda 50/50</strong> retira duas opções erradas ao acaso. Você pode usá-la três vezes na partida, uma por pergunta.</p>
@@ -102,9 +113,10 @@
   </dialog>
   <dialog id="confirmacao" aria-labelledby="msg-reiniciar">
     <h2 id="msg-reiniciar">Reiniciar partida?</h2>
-    <p>A pontuação será zerada. Você receberá três ajudas e um novo sorteio de perguntas.</p>
+    <p>A pontuação será zerada. Você receberá três ajudas e um novo sorteio de perguntas do mesmo período, ou pode escolher outro.</p>
     <form method="dialog">
       <button class="cancelar" value="cancelar" autofocus>Cancelar</button>
+      <button class="cancelar" value="trocar">Trocar período</button>
       <button class="principal" value="reiniciar">Reiniciar</button>
     </form>
   </dialog>
